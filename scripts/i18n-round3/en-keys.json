@@ -172,23 +172,6 @@
   "r3_1": "Simple configs — Cargo.toml, pyproject.toml, Hugo",
   "r3_2": "Prefer TOML for application-level configuration files to provide a clean and obvious interface for end-users who might need to edit them manually."
  },
- "pipe": {
-  "r3_0": "Search tools...",
-  "r3_1": "Paste your data here, or try a recipe below...",
-  "r3_2": "Share pipeline (no data included)",
-  "r3_3": "Save to browser",
-  "r3_4": "Clear pipeline",
-  "r3_5": "Share",
-  "r3_6": "Save",
-  "r3_7": "Clear",
-  "r3_8": "+ Add Step",
-  "r3_9": "Copy",
-  "r3_10": "Download",
-  "r3_11": "Input",
-  "r3_12": "Final Output",
-  "r3_13": "Try a recipe",
-  "r3_14": "Add a step"
- },
  "public-repos-not-automation": {
   "r3_0": "maintainers"
  },
@@ -237,16 +220,6 @@
  },
  "prompt-template-builder": {
   "r3_0": "Custom output format"
- },
- "token-counter": {
-  "r3_0": "Model",
-  "r3_1": "Context window (tokens)",
-  "r3_2": "Model token count",
-  "r3_3": "Exact",
-  "r3_4": "Token boundaries",
-  "r3_5": "input tokens",
-  "r3_6": "Enter a context window to see usage.",
-  "r3_7": "Token boundaries are shown for exact (OpenAI) encodings once the tokenizer has loaded."
  },
  "user-agent-decoder": {
   "r3_0": "Copy JSON",

@@ -32,7 +32,11 @@ describe("repo-ops route", () => {
   });
 
   it("replaces the three catalog entries and redirects each former path", () => {
-    expect(TOOLS).toHaveLength(50);
+    // 48 after token-counter + pipe were retired on 2026-09-10.
+    expect(TOOLS).toHaveLength(48);
+    const ids = TOOLS.map((tool) => tool.id);
+    expect(ids).not.toContain("token-counter");
+    expect(ids).not.toContain("pipe");
     expect(TOOLS.find((tool) => tool.id === "repo-ops")).toBeTruthy();
     const redirects = {
       "/public-repos-yml-builder": "inventory",

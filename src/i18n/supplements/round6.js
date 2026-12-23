@@ -1043,31 +1043,6 @@ export default {
           "r64_3": "Edit directives and instantly see the full header value."
         }
       },
-      "pipe": {
-        "ui": {
-          "r64_0": "Pipe Mode",
-          "r64_1": "Chain tools together. Your data is processed in your browser, not sent to our servers.",
-          "r64_2": "Beta",
-          "r64_3": "Pipe Mode is new — pipelines and recipes may still change.",
-          "r64_4": "Text Case Converter",
-          "r64_5": "Base64 Encode/Decode",
-          "r64_6": "URL Encode/Decode",
-          "r64_7": "JSON Format/Minify",
-          "r64_8": "Line Sort & Dedupe",
-          "r64_9": "Text",
-          "r64_10": "Encoding",
-          "r64_11": "Format",
-          "r64_12": "Decode JWT payload",
-          "r64_13": "Sort & dedupe lines",
-          "r64_14": "Base64 for a URL parameter",
-          "r64_15": "Try it →",
-          "r64_16": "Recipe gallery",
-          "r6_0": "Search tools",
-          "r6_1": "Close palette",
-          "r6_2": "Search tools...",
-          "r6_3": "Search tools"
-        }
-      },
       "uuid-generator": {
         "ui": {
           "r65_0": "Generate multiple UUIDs or GUIDs at once without any network requests.",
@@ -1312,16 +1287,6 @@ export default {
           "r65_2": "Parsing and analysis happen in your browser; the message you paste is not sent to our servers."
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "Help: Tokenization differs by model. This tool estimates tokens using byte/character heuristics; use it for planning and budgeting, not exact billing.",
-          "r65_1": "Help: If you don’t have an actual completion, set an expected output budget to estimate total cost.",
-          "r65_2": "Your text never leaves the browser. The exact OpenAI tokenizer file is fetched from this site only when an OpenAI model is selected and text is entered."
-        },
-        "js": {
-          "r65_0": "Exact count for raw text with the {encoding} encoding (gpt-tokenizer 4.1.0). Special tokens such as <|endoftext|> are counted as plain text; chat message formatting adds a few tokens per message."
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "e.g., A table with columns: finding | severity | fix",
@@ -1547,7 +1512,7 @@ export default {
     "home": {
       "trustClient": "Runs in the tab",
       "trustAccount": "No account",
-      "trustCount": "47 tools",
+      "trustCount": "45 tools",
       "trustLangs": "10 languages",
       "noResultsHint": "Try a different search term.",
       "ctaBrowse": "Browse all tools",
@@ -2616,31 +2581,6 @@ export default {
           "r64_3": "지시어를 편집하면 전체 헤더 값을 바로 확인할 수 있습니다."
         }
       },
-      "pipe": {
-        "ui": {
-          "r64_0": "파이프 모드",
-          "r64_1": "도구를 연결해 사용하세요. 데이터는 브라우저에서 처리되며 서버로 전송되지 않습니다.",
-          "r64_2": "베타",
-          "r64_3": "파이프 모드는 새 기능이라 파이프라인과 레시피가 바뀔 수 있습니다.",
-          "r64_4": "텍스트 대소문자 변환",
-          "r64_5": "Base64 인코딩/디코딩",
-          "r64_6": "URL 인코딩/디코딩",
-          "r64_7": "JSON 정렬/압축",
-          "r64_8": "줄 정렬 및 중복 제거",
-          "r64_9": "텍스트",
-          "r64_10": "인코딩",
-          "r64_11": "서식",
-          "r64_12": "JWT 페이로드 디코딩",
-          "r64_13": "줄 정렬 및 중복 제거",
-          "r64_14": "URL 파라미터용 Base64",
-          "r64_15": "사용해 보기 →",
-          "r64_16": "레시피 모음",
-          "r6_0": "도구 검색",
-          "r6_1": "팔레트 닫기",
-          "r6_2": "도구 검색...",
-          "r6_3": "도구 검색"
-        }
-      },
       "uuid-generator": {
         "ui": {
           "r65_0": "네트워크 요청 없이 여러 UUID 또는 GUID를 한 번에 생성합니다.",
@@ -2885,16 +2825,6 @@ export default {
           "r65_2": "파싱과 분석은 브라우저에서 이루어지며, 붙여넣은 메시지는 서버로 전송되지 않습니다."
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "도움말: 토큰화 방식은 모델마다 다릅니다. 이 도구는 바이트/문자 휴리스틱으로 토큰을 추정하므로 정확한 과금이 아니라 계획과 예산 수립용으로 사용하세요.",
-          "r65_1": "도움말: 실제 응답이 없다면 예상 출력 예산을 설정해 총비용을 추정하세요.",
-          "r65_2": "텍스트는 브라우저 밖으로 나가지 않습니다. 정확한 OpenAI 토크나이저 파일은 OpenAI 모델을 선택하고 텍스트를 입력했을 때만 이 사이트에서 받아옵니다."
-        },
-        "js": {
-          "r65_0": "{encoding} 인코딩으로 원본 텍스트를 정확히 센 값입니다(gpt-tokenizer 4.1.0). <|endoftext|> 같은 특수 토큰은 일반 텍스트로 세며, 채팅 메시지 형식은 메시지마다 토큰을 몇 개 더합니다."
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "예: 열이 finding | severity | fix인 표",
@@ -3120,7 +3050,7 @@ export default {
     "home": {
       "trustClient": "탭 안에서 실행",
       "trustAccount": "계정 불필요",
-      "trustCount": "도구 47개",
+      "trustCount": "도구 45개",
       "trustLangs": "10개 언어",
       "noResultsHint": "다른 검색어로 시도해 보세요.",
       "ctaBrowse": "모든 도구 보기",
@@ -4189,31 +4119,6 @@ export default {
           "r64_3": "ディレクティブを編集すると、ヘッダー全体の値をすぐに確認できます。"
         }
       },
-      "pipe": {
-        "ui": {
-          "r64_0": "パイプモード",
-          "r64_1": "ツールをつなげて使えます。データはブラウザ内で処理され、サーバーには送信されません。",
-          "r64_2": "ベータ",
-          "r64_3": "パイプモードは新機能のため、パイプラインやレシピは変更される可能性があります。",
-          "r64_4": "テキストのケース変換",
-          "r64_5": "Base64 エンコード/デコード",
-          "r64_6": "URL エンコード/デコード",
-          "r64_7": "JSON 整形/圧縮",
-          "r64_8": "行の並べ替えと重複削除",
-          "r64_9": "テキスト",
-          "r64_10": "エンコード",
-          "r64_11": "フォーマット",
-          "r64_12": "JWTペイロードをデコード",
-          "r64_13": "行を並べ替えて重複を削除",
-          "r64_14": "URLパラメーター用のBase64",
-          "r64_15": "試してみる →",
-          "r64_16": "レシピ一覧",
-          "r6_0": "ツールを検索",
-          "r6_1": "パレットを閉じる",
-          "r6_2": "ツールを検索...",
-          "r6_3": "ツールを検索"
-        }
-      },
       "uuid-generator": {
         "ui": {
           "r65_0": "ネットワーク通信なしで複数の UUID/GUID を一度に生成します。",
@@ -4458,16 +4363,6 @@ export default {
           "r65_2": "解析と分析はブラウザ内で行われ、貼り付けたメッセージはサーバーに送信されません。"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "ヘルプ: トークン化はモデルごとに異なります。このツールはバイト／文字のヒューリスティックで推定するため、正確な課金ではなく計画や予算づくりに使ってください。",
-          "r65_1": "ヘルプ: 実際の出力がない場合は、想定出力量を設定して総コストを見積もってください。",
-          "r65_2": "テキストはブラウザの外に出ません。正確な OpenAI トークナイザーファイルは、OpenAI モデルを選んでテキストを入力したときだけこのサイトから取得します。"
-        },
-        "js": {
-          "r65_0": "{encoding} エンコーディングによる生テキストの正確なカウントです（gpt-tokenizer 4.1.0）。<|endoftext|> などの特殊トークンは通常テキストとして数え、チャット形式ではメッセージごとに数トークン増えます。"
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "例: 列が finding | severity | fix の表",
@@ -4693,7 +4588,7 @@ export default {
     "home": {
       "trustClient": "タブ内で動作",
       "trustAccount": "アカウント不要",
-      "trustCount": "47のツール",
+      "trustCount": "45のツール",
       "trustLangs": "10言語",
       "noResultsHint": "別のキーワードで検索してみてください。",
       "ctaBrowse": "すべてのツールを見る",
@@ -5762,31 +5657,6 @@ export default {
           "r64_3": "Edita las directivas y ve al instante el valor completo de la cabecera."
         }
       },
-      "pipe": {
-        "ui": {
-          "r64_0": "Modo Pipe",
-          "r64_1": "Encadena herramientas. Tus datos se procesan en tu navegador y no se envían a nuestros servidores.",
-          "r64_2": "Beta",
-          "r64_3": "El modo Pipe es nuevo: las canalizaciones y recetas aún pueden cambiar.",
-          "r64_4": "Conversor de mayúsculas y minúsculas",
-          "r64_5": "Codificar/decodificar Base64",
-          "r64_6": "Codificar/decodificar URL",
-          "r64_7": "Formatear/minificar JSON",
-          "r64_8": "Ordenar líneas y quitar duplicados",
-          "r64_9": "Texto",
-          "r64_10": "Codificación",
-          "r64_11": "Formato",
-          "r64_12": "Decodificar el payload de un JWT",
-          "r64_13": "Ordenar y quitar líneas duplicadas",
-          "r64_14": "Base64 para un parámetro de URL",
-          "r64_15": "Pruébalo →",
-          "r64_16": "Galería de recetas",
-          "r6_0": "Buscar herramientas",
-          "r6_1": "Cerrar la paleta",
-          "r6_2": "Buscar herramientas...",
-          "r6_3": "Buscar herramientas"
-        }
-      },
       "uuid-generator": {
         "ui": {
           "r65_0": "Genera varios UUID o GUID a la vez sin ninguna solicitud de red.",
@@ -6031,16 +5901,6 @@ export default {
           "r65_2": "El análisis se realiza en tu navegador; el mensaje que pegas no se envía a nuestros servidores."
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "Ayuda: La tokenización varía según el modelo. Esta herramienta estima tokens con heurísticas de bytes/caracteres; úsala para planificar y presupuestar, no para facturación exacta.",
-          "r65_1": "Ayuda: Si no tienes una respuesta real, define un presupuesto de salida esperado para estimar el costo total.",
-          "r65_2": "Tu texto nunca sale del navegador. El archivo exacto del tokenizador de OpenAI se descarga de este sitio solo cuando eliges un modelo de OpenAI e introduces texto."
-        },
-        "js": {
-          "r65_0": "Recuento exacto del texto sin formato con la codificación {encoding} (gpt-tokenizer 4.1.0). Los tokens especiales como <|endoftext|> se cuentan como texto normal; el formato de mensajes de chat añade algunos tokens por mensaje."
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "p. ej., una tabla con columnas: finding | severity | fix",
@@ -6266,7 +6126,7 @@ export default {
     "home": {
       "trustClient": "Se ejecuta en la pestaña",
       "trustAccount": "Sin cuenta",
-      "trustCount": "47 herramientas",
+      "trustCount": "45 herramientas",
       "trustLangs": "10 idiomas",
       "noResultsHint": "Prueba con otro término de búsqueda.",
       "ctaBrowse": "Ver todas las herramientas",
@@ -7335,31 +7195,6 @@ export default {
           "r64_3": "编辑指令，即时查看完整的头部值。"
         }
       },
-      "pipe": {
-        "ui": {
-          "r64_0": "管道模式",
-          "r64_1": "将工具串联起来。你的数据在浏览器中处理，不会发送到我们的服务器。",
-          "r64_2": "测试版",
-          "r64_3": "管道模式是新功能，管道和配方仍可能变化。",
-          "r64_4": "文本大小写转换",
-          "r64_5": "Base64 编码/解码",
-          "r64_6": "URL 编码/解码",
-          "r64_7": "JSON 格式化/压缩",
-          "r64_8": "行排序与去重",
-          "r64_9": "文本",
-          "r64_10": "编码",
-          "r64_11": "格式",
-          "r64_12": "解码 JWT 载荷",
-          "r64_13": "排序并去除重复行",
-          "r64_14": "用于 URL 参数的 Base64",
-          "r64_15": "试一试 →",
-          "r64_16": "配方库",
-          "r6_0": "搜索工具",
-          "r6_1": "关闭面板",
-          "r6_2": "搜索工具...",
-          "r6_3": "搜索工具"
-        }
-      },
       "uuid-generator": {
         "ui": {
           "r65_0": "无需任何网络请求，一次生成多个 UUID 或 GUID。",
@@ -7604,16 +7439,6 @@ export default {
           "r65_2": "解析与分析在浏览器中完成；你粘贴的邮件不会发送到我们的服务器。"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "帮助：不同模型的分词方式不同。本工具用字节/字符启发式估算 token，适合规划和预算，不适合精确计费。",
-          "r65_1": "帮助：如果没有实际输出，可设置预期输出预算来估算总成本。",
-          "r65_2": "你的文本不会离开浏览器。只有在选择 OpenAI 模型并输入文本时，才会从本站获取精确的 OpenAI 分词器文件。"
-        },
-        "js": {
-          "r65_0": "使用 {encoding} 编码对原始文本的精确计数（gpt-tokenizer 4.1.0）。<|endoftext|> 等特殊 token 按普通文本计算；聊天消息格式每条会多出几个 token。"
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "例如：包含 finding | severity | fix 列的表格",
@@ -7839,7 +7664,7 @@ export default {
     "home": {
       "trustClient": "在标签页中运行",
       "trustAccount": "无需账号",
-      "trustCount": "47 款工具",
+      "trustCount": "45 款工具",
       "trustLangs": "10 种语言",
       "noResultsHint": "试试其他搜索词。",
       "ctaBrowse": "浏览全部工具",
@@ -8908,31 +8733,6 @@ export default {
           "r64_3": "編輯指令，即時查看完整的標頭值。"
         }
       },
-      "pipe": {
-        "ui": {
-          "r64_0": "管線模式",
-          "r64_1": "將工具串接起來。你的資料在瀏覽器中處理，不會傳送到我們的伺服器。",
-          "r64_2": "測試版",
-          "r64_3": "管線模式是新功能，管線與配方仍可能變更。",
-          "r64_4": "文字大小寫轉換",
-          "r64_5": "Base64 編碼/解碼",
-          "r64_6": "URL 編碼/解碼",
-          "r64_7": "JSON 格式化/壓縮",
-          "r64_8": "行排序與去重",
-          "r64_9": "文字",
-          "r64_10": "編碼",
-          "r64_11": "格式",
-          "r64_12": "解碼 JWT 酬載",
-          "r64_13": "排序並移除重複行",
-          "r64_14": "用於 URL 參數的 Base64",
-          "r64_15": "試試看 →",
-          "r64_16": "配方庫",
-          "r6_0": "搜尋工具",
-          "r6_1": "關閉面板",
-          "r6_2": "搜尋工具...",
-          "r6_3": "搜尋工具"
-        }
-      },
       "uuid-generator": {
         "ui": {
           "r65_0": "無需任何網路請求，一次產生多個 UUID 或 GUID。",
@@ -9177,16 +8977,6 @@ export default {
           "r65_2": "解析與分析在瀏覽器中完成；你貼上的郵件不會傳送到我們的伺服器。"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "說明：不同模型的斷詞方式不同。本工具以位元組／字元啟發式估算 token，適合規劃與預算，不適合精確計費。",
-          "r65_1": "說明：若沒有實際輸出，可設定預期輸出預算來估算總成本。",
-          "r65_2": "你的文字不會離開瀏覽器。只有在選擇 OpenAI 模型並輸入文字時，才會從本站取得精確的 OpenAI 斷詞器檔案。"
-        },
-        "js": {
-          "r65_0": "使用 {encoding} 編碼對原始文字的精確計數（gpt-tokenizer 4.1.0）。<|endoftext|> 等特殊 token 以一般文字計算；聊天訊息格式每則會多出幾個 token。"
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "例如：含 finding | severity | fix 欄位的表格",
@@ -9412,7 +9202,7 @@ export default {
     "home": {
       "trustClient": "在分頁中執行",
       "trustAccount": "無需帳號",
-      "trustCount": "47 款工具",
+      "trustCount": "45 款工具",
       "trustLangs": "10 種語言",
       "noResultsHint": "試試其他搜尋詞。",
       "ctaBrowse": "瀏覽所有工具",
@@ -10481,31 +10271,6 @@ export default {
           "r64_3": "Modifiez les directives et voyez aussitôt la valeur complète de l'en-tête."
         }
       },
-      "pipe": {
-        "ui": {
-          "r64_0": "Mode Pipe",
-          "r64_1": "Enchaînez les outils. Vos données sont traitées dans votre navigateur, pas envoyées à nos serveurs.",
-          "r64_2": "Bêta",
-          "r64_3": "Le mode Pipe est nouveau : les pipelines et les recettes peuvent encore changer.",
-          "r64_4": "Convertisseur de casse",
-          "r64_5": "Encoder/décoder en Base64",
-          "r64_6": "Encoder/décoder une URL",
-          "r64_7": "Formater/minifier le JSON",
-          "r64_8": "Trier les lignes et dédoublonner",
-          "r64_9": "Texte",
-          "r64_10": "Encodage",
-          "r64_11": "Format",
-          "r64_12": "Décoder la charge utile d'un JWT",
-          "r64_13": "Trier et dédoublonner des lignes",
-          "r64_14": "Base64 pour un paramètre d'URL",
-          "r64_15": "Essayer →",
-          "r64_16": "Galerie de recettes",
-          "r6_0": "Rechercher des outils",
-          "r6_1": "Fermer la palette",
-          "r6_2": "Rechercher des outils...",
-          "r6_3": "Rechercher des outils"
-        }
-      },
       "uuid-generator": {
         "ui": {
           "r65_0": "Générez plusieurs UUID ou GUID à la fois, sans aucune requête réseau.",
@@ -10750,16 +10515,6 @@ export default {
           "r65_2": "L'analyse se fait dans votre navigateur ; le message collé n'est pas envoyé à nos serveurs."
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "Aide : La tokenisation varie selon le modèle. Cet outil estime les tokens par heuristiques octets/caractères ; utilisez-le pour planifier et budgéter, pas pour une facturation exacte.",
-          "r65_1": "Aide : Sans réponse réelle, définissez un budget de sortie prévu pour estimer le coût total.",
-          "r65_2": "Votre texte ne quitte jamais le navigateur. Le fichier exact du tokenizer OpenAI n'est récupéré depuis ce site que si un modèle OpenAI est choisi et du texte saisi."
-        },
-        "js": {
-          "r65_0": "Décompte exact du texte brut avec l'encodage {encoding} (gpt-tokenizer 4.1.0). Les tokens spéciaux comme <|endoftext|> sont comptés comme du texte ; le format des messages de chat ajoute quelques tokens par message."
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "ex. : un tableau avec les colonnes finding | severity | fix",
@@ -10985,7 +10740,7 @@ export default {
     "home": {
       "trustClient": "Fonctionne dans l'onglet",
       "trustAccount": "Sans compte",
-      "trustCount": "47 outils",
+      "trustCount": "45 outils",
       "trustLangs": "10 langues",
       "noResultsHint": "Essayez un autre terme de recherche.",
       "ctaBrowse": "Voir tous les outils",
@@ -12054,31 +11809,6 @@ export default {
           "r64_3": "Direktiven bearbeiten und sofort den vollständigen Header-Wert sehen."
         }
       },
-      "pipe": {
-        "ui": {
-          "r64_0": "Pipe-Modus",
-          "r64_1": "Tools verketten. Ihre Daten werden in Ihrem Browser verarbeitet und nicht an unsere Server gesendet.",
-          "r64_2": "Beta",
-          "r64_3": "Der Pipe-Modus ist neu – Pipelines und Rezepte können sich noch ändern.",
-          "r64_4": "Groß-/Kleinschreibung umwandeln",
-          "r64_5": "Base64 kodieren/dekodieren",
-          "r64_6": "URL kodieren/dekodieren",
-          "r64_7": "JSON formatieren/minifizieren",
-          "r64_8": "Zeilen sortieren und deduplizieren",
-          "r64_9": "Text",
-          "r64_10": "Kodierung",
-          "r64_11": "Format",
-          "r64_12": "JWT-Payload dekodieren",
-          "r64_13": "Zeilen sortieren und Duplikate entfernen",
-          "r64_14": "Base64 für einen URL-Parameter",
-          "r64_15": "Ausprobieren →",
-          "r64_16": "Rezeptgalerie",
-          "r6_0": "Tools suchen",
-          "r6_1": "Palette schließen",
-          "r6_2": "Tools suchen...",
-          "r6_3": "Tools suchen"
-        }
-      },
       "uuid-generator": {
         "ui": {
           "r65_0": "Mehrere UUIDs oder GUIDs auf einmal erzeugen – ganz ohne Netzwerkanfragen.",
@@ -12323,16 +12053,6 @@ export default {
           "r65_2": "Parsing und Analyse laufen in Ihrem Browser; die eingefügte Nachricht wird nicht an unsere Server gesendet."
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "Hilfe: Die Tokenisierung unterscheidet sich je Modell. Dieses Tool schätzt Tokens per Byte-/Zeichen-Heuristik; nutzen Sie es zur Planung und Budgetierung, nicht für exakte Abrechnung.",
-          "r65_1": "Hilfe: Ohne tatsächliche Antwort legen Sie ein erwartetes Ausgabebudget fest, um die Gesamtkosten zu schätzen.",
-          "r65_2": "Ihr Text verlässt nie den Browser. Die exakte OpenAI-Tokenizer-Datei wird nur von dieser Website geladen, wenn ein OpenAI-Modell gewählt und Text eingegeben ist."
-        },
-        "js": {
-          "r65_0": "Exakte Zählung für Rohtext mit der Kodierung {encoding} (gpt-tokenizer 4.1.0). Sondertokens wie <|endoftext|> zählen als normaler Text; das Chat-Nachrichtenformat fügt pro Nachricht einige Tokens hinzu."
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "z. B. eine Tabelle mit den Spalten finding | severity | fix",
@@ -12558,7 +12278,7 @@ export default {
     "home": {
       "trustClient": "Läuft im Tab",
       "trustAccount": "Kein Konto",
-      "trustCount": "47 Tools",
+      "trustCount": "45 Tools",
       "trustLangs": "10 Sprachen",
       "noResultsHint": "Versuchen Sie einen anderen Suchbegriff.",
       "ctaBrowse": "Alle Tools ansehen",
@@ -13627,31 +13347,6 @@ export default {
           "r64_3": "Edite as diretivas e veja na hora o valor completo do cabeçalho."
         }
       },
-      "pipe": {
-        "ui": {
-          "r64_0": "Modo Pipe",
-          "r64_1": "Encadeie ferramentas. Seus dados são processados no navegador, não enviados aos nossos servidores.",
-          "r64_2": "Beta",
-          "r64_3": "O modo Pipe é novo: pipelines e receitas ainda podem mudar.",
-          "r64_4": "Conversor de maiúsculas/minúsculas",
-          "r64_5": "Codificar/decodificar Base64",
-          "r64_6": "Codificar/decodificar URL",
-          "r64_7": "Formatar/minificar JSON",
-          "r64_8": "Ordenar linhas e remover duplicatas",
-          "r64_9": "Texto",
-          "r64_10": "Codificação",
-          "r64_11": "Formato",
-          "r64_12": "Decodificar o payload de um JWT",
-          "r64_13": "Ordenar e remover linhas duplicadas",
-          "r64_14": "Base64 para um parâmetro de URL",
-          "r64_15": "Experimente →",
-          "r64_16": "Galeria de receitas",
-          "r6_0": "Pesquisar ferramentas",
-          "r6_1": "Fechar a paleta",
-          "r6_2": "Pesquisar ferramentas...",
-          "r6_3": "Pesquisar ferramentas"
-        }
-      },
       "uuid-generator": {
         "ui": {
           "r65_0": "Gere vários UUIDs ou GUIDs de uma vez, sem nenhuma requisição de rede.",
@@ -13896,16 +13591,6 @@ export default {
           "r65_2": "A análise acontece no seu navegador; a mensagem colada não é enviada aos nossos servidores."
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "Ajuda: A tokenização varia por modelo. Esta ferramenta estima tokens com heurísticas de bytes/caracteres; use-a para planejar e orçar, não para cobrança exata.",
-          "r65_1": "Ajuda: Se não tiver uma resposta real, defina um orçamento de saída esperado para estimar o custo total.",
-          "r65_2": "Seu texto nunca sai do navegador. O arquivo exato do tokenizador da OpenAI é baixado deste site só quando um modelo OpenAI é escolhido e há texto."
-        },
-        "js": {
-          "r65_0": "Contagem exata do texto bruto com a codificação {encoding} (gpt-tokenizer 4.1.0). Tokens especiais como <|endoftext|> contam como texto comum; a formatação de mensagens de chat adiciona alguns tokens por mensagem."
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "ex.: uma tabela com as colunas finding | severity | fix",
@@ -14131,7 +13816,7 @@ export default {
     "home": {
       "trustClient": "Roda na aba",
       "trustAccount": "Sem conta",
-      "trustCount": "47 ferramentas",
+      "trustCount": "45 ferramentas",
       "trustLangs": "10 idiomas",
       "noResultsHint": "Tente outro termo de busca.",
       "ctaBrowse": "Ver todas as ferramentas",
@@ -15200,31 +14885,6 @@ export default {
           "r64_3": "Chỉnh sửa chỉ thị và xem ngay giá trị header đầy đủ."
         }
       },
-      "pipe": {
-        "ui": {
-          "r64_0": "Chế độ Pipe",
-          "r64_1": "Nối các công cụ với nhau. Dữ liệu của bạn được xử lý trong trình duyệt, không gửi đến máy chủ của chúng tôi.",
-          "r64_2": "Beta",
-          "r64_3": "Chế độ Pipe còn mới — pipeline và công thức có thể vẫn thay đổi.",
-          "r64_4": "Chuyển kiểu chữ văn bản",
-          "r64_5": "Mã hóa/giải mã Base64",
-          "r64_6": "Mã hóa/giải mã URL",
-          "r64_7": "Định dạng/thu gọn JSON",
-          "r64_8": "Sắp xếp và loại trùng dòng",
-          "r64_9": "Văn bản",
-          "r64_10": "Mã hóa",
-          "r64_11": "Định dạng",
-          "r64_12": "Giải mã payload JWT",
-          "r64_13": "Sắp xếp và loại dòng trùng",
-          "r64_14": "Base64 cho tham số URL",
-          "r64_15": "Dùng thử →",
-          "r64_16": "Thư viện công thức",
-          "r6_0": "Tìm công cụ",
-          "r6_1": "Đóng bảng công cụ",
-          "r6_2": "Tìm công cụ...",
-          "r6_3": "Tìm công cụ"
-        }
-      },
       "uuid-generator": {
         "ui": {
           "r65_0": "Tạo nhiều UUID hoặc GUID cùng lúc mà không cần yêu cầu mạng nào.",
@@ -15469,16 +15129,6 @@ export default {
           "r65_2": "Việc phân tích diễn ra trong trình duyệt; thư bạn dán không được gửi đến máy chủ của chúng tôi."
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "Trợ giúp: Cách tách token khác nhau theo mô hình. Công cụ này ước tính token bằng heuristic byte/ký tự; hãy dùng để lập kế hoạch và ngân sách, không phải tính phí chính xác.",
-          "r65_1": "Trợ giúp: Nếu chưa có phản hồi thực tế, hãy đặt ngân sách đầu ra dự kiến để ước tính tổng chi phí.",
-          "r65_2": "Văn bản của bạn không rời khỏi trình duyệt. Tệp tokenizer chính xác của OpenAI chỉ được tải từ trang này khi bạn chọn mô hình OpenAI và nhập văn bản."
-        },
-        "js": {
-          "r65_0": "Số đếm chính xác cho văn bản thô với mã hóa {encoding} (gpt-tokenizer 4.1.0). Token đặc biệt như <|endoftext|> được đếm như văn bản thường; định dạng tin nhắn chat thêm vài token mỗi tin."
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "vd: một bảng có các cột finding | severity | fix",
@@ -15704,7 +15354,7 @@ export default {
     "home": {
       "trustClient": "Chạy ngay trong tab",
       "trustAccount": "Không cần tài khoản",
-      "trustCount": "47 công cụ",
+      "trustCount": "45 công cụ",
       "trustLangs": "10 ngôn ngữ",
       "noResultsHint": "Hãy thử từ khóa khác.",
       "ctaBrowse": "Xem tất cả công cụ",

@@ -63,14 +63,6 @@ export default {
           "r4_20": "Array"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "Enter the model's context window"
-        },
-        "js": {
-          "r4_0": "Copy failed: the browser blocked clipboard access."
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "Copied!",
@@ -163,21 +155,6 @@ export default {
       "wireguard-config": {
         "js": {
           "r4_0": "PublicKey for this PrivateKey:"
-        }
-      },
-      "pipe": {
-        "js": {
-          "r4_9": "No tools match",
-          "r4_0": "Move up (Alt+Up)",
-          "r4_1": "Move down (Alt+Down)",
-          "r4_2": "Waiting...",
-          "r4_3": "Skipped",
-          "r4_4": "Error in step",
-          "r4_10": "Try it →",
-          "r4_5": "Copied!",
-          "r4_6": "Link copied!",
-          "r4_7": "Saved!",
-          "r4_8": "Someone shared this pipeline with you. Paste your data above to run it."
         }
       },
       "timestamp-converter": {
@@ -305,14 +282,6 @@ export default {
           "r4_20": "배열"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "모델의 컨텍스트 창 크기를 입력하세요"
-        },
-        "js": {
-          "r4_0": "복사 실패: 브라우저가 클립보드 접근을 막았습니다."
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "복사했습니다!",
@@ -405,21 +374,6 @@ export default {
       "wireguard-config": {
         "js": {
           "r4_0": "이 PrivateKey의 PublicKey:"
-        }
-      },
-      "pipe": {
-        "js": {
-          "r4_9": "일치하는 도구가 없습니다",
-          "r4_0": "위로 이동(Alt+Up)",
-          "r4_1": "아래로 이동(Alt+Down)",
-          "r4_2": "대기 중...",
-          "r4_3": "건너뜀",
-          "r4_4": "오류가 난 단계",
-          "r4_10": "사용해 보기 →",
-          "r4_5": "복사했습니다!",
-          "r4_6": "링크를 복사했습니다!",
-          "r4_7": "저장했습니다!",
-          "r4_8": "누군가 이 파이프라인을 공유했습니다. 위에 데이터를 붙여 넣으면 실행됩니다."
         }
       },
       "timestamp-converter": {
@@ -547,14 +501,6 @@ export default {
           "r4_20": "配列"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "モデルのコンテキストウィンドウを入力"
-        },
-        "js": {
-          "r4_0": "コピー失敗: ブラウザがクリップボードへのアクセスをブロックしました。"
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "コピーしました!",
@@ -647,21 +593,6 @@ export default {
       "wireguard-config": {
         "js": {
           "r4_0": "このPrivateKeyのPublicKey:"
-        }
-      },
-      "pipe": {
-        "js": {
-          "r4_9": "一致するツールはありません",
-          "r4_0": "上へ移動(Alt+Up)",
-          "r4_1": "下へ移動(Alt+Down)",
-          "r4_2": "待機中...",
-          "r4_3": "スキップ",
-          "r4_4": "エラーが起きたステップ",
-          "r4_10": "試してみる →",
-          "r4_5": "コピーしました!",
-          "r4_6": "リンクをコピーしました!",
-          "r4_7": "保存しました!",
-          "r4_8": "誰かがこのパイプラインを共有しました。上にデータを貼り付けると実行されます。"
         }
       },
       "timestamp-converter": {
@@ -789,14 +720,6 @@ export default {
           "r4_20": "Array"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "Introduce la ventana de contexto del modelo"
-        },
-        "js": {
-          "r4_0": "Error al copiar: el navegador bloqueó el acceso al portapapeles."
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "¡Copiado!",
@@ -889,21 +812,6 @@ export default {
       "wireguard-config": {
         "js": {
           "r4_0": "PublicKey de esta PrivateKey:"
-        }
-      },
-      "pipe": {
-        "js": {
-          "r4_9": "Ninguna herramienta coincide",
-          "r4_0": "Subir (Alt+Arriba)",
-          "r4_1": "Bajar (Alt+Abajo)",
-          "r4_2": "Esperando...",
-          "r4_3": "Omitido",
-          "r4_4": "Error en el paso",
-          "r4_10": "Probar →",
-          "r4_5": "¡Copiado!",
-          "r4_6": "¡Enlace copiado!",
-          "r4_7": "¡Guardado!",
-          "r4_8": "Alguien compartió esta canalización contigo. Pega tus datos arriba para ejecutarla."
         }
       },
       "timestamp-converter": {
@@ -1031,14 +939,6 @@ export default {
           "r4_20": "数组"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "输入模型的上下文窗口大小"
-        },
-        "js": {
-          "r4_0": "复制失败:浏览器阻止了剪贴板访问。"
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "已复制!",
@@ -1131,21 +1031,6 @@ export default {
       "wireguard-config": {
         "js": {
           "r4_0": "此 PrivateKey 对应的 PublicKey:"
-        }
-      },
-      "pipe": {
-        "js": {
-          "r4_9": "没有匹配的工具",
-          "r4_0": "上移(Alt+Up)",
-          "r4_1": "下移(Alt+Down)",
-          "r4_2": "等待中...",
-          "r4_3": "已跳过",
-          "r4_4": "出错的步骤",
-          "r4_10": "试一试 →",
-          "r4_5": "已复制!",
-          "r4_6": "链接已复制!",
-          "r4_7": "已保存!",
-          "r4_8": "有人与你分享了这个流水线。在上方粘贴数据即可运行。"
         }
       },
       "timestamp-converter": {
@@ -1273,14 +1158,6 @@ export default {
           "r4_20": "陣列"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "輸入模型的內容視窗大小"
-        },
-        "js": {
-          "r4_0": "複製失敗:瀏覽器封鎖了剪貼簿存取。"
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "已複製!",
@@ -1373,21 +1250,6 @@ export default {
       "wireguard-config": {
         "js": {
           "r4_0": "這個 PrivateKey 對應的 PublicKey:"
-        }
-      },
-      "pipe": {
-        "js": {
-          "r4_9": "沒有符合的工具",
-          "r4_0": "上移(Alt+Up)",
-          "r4_1": "下移(Alt+Down)",
-          "r4_2": "等待中...",
-          "r4_3": "已略過",
-          "r4_4": "出錯的步驟",
-          "r4_10": "試試看 →",
-          "r4_5": "已複製!",
-          "r4_6": "連結已複製!",
-          "r4_7": "已儲存!",
-          "r4_8": "有人與你分享了這個管線。在上方貼上資料即可執行。"
         }
       },
       "timestamp-converter": {
@@ -1515,14 +1377,6 @@ export default {
           "r4_20": "Tableau"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "Saisissez la fenêtre de contexte du modèle"
-        },
-        "js": {
-          "r4_0": "Échec de la copie : le navigateur a bloqué l'accès au presse-papiers."
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "Copié !",
@@ -1615,21 +1469,6 @@ export default {
       "wireguard-config": {
         "js": {
           "r4_0": "PublicKey de cette PrivateKey :"
-        }
-      },
-      "pipe": {
-        "js": {
-          "r4_9": "Aucun outil ne correspond",
-          "r4_0": "Monter (Alt+Haut)",
-          "r4_1": "Descendre (Alt+Bas)",
-          "r4_2": "En attente...",
-          "r4_3": "Ignorée",
-          "r4_4": "Erreur à l'étape",
-          "r4_10": "Essayer →",
-          "r4_5": "Copié !",
-          "r4_6": "Lien copié !",
-          "r4_7": "Enregistré !",
-          "r4_8": "Quelqu'un a partagé ce pipeline avec vous. Collez vos données ci-dessus pour l'exécuter."
         }
       },
       "timestamp-converter": {
@@ -1757,14 +1596,6 @@ export default {
           "r4_20": "Array"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "Kontextfenster des Modells eingeben"
-        },
-        "js": {
-          "r4_0": "Kopieren fehlgeschlagen: Der Browser hat den Zugriff auf die Zwischenablage blockiert."
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "Kopiert!",
@@ -1857,21 +1688,6 @@ export default {
       "wireguard-config": {
         "js": {
           "r4_0": "PublicKey zu diesem PrivateKey:"
-        }
-      },
-      "pipe": {
-        "js": {
-          "r4_9": "Keine passenden Tools",
-          "r4_0": "Nach oben (Alt+Oben)",
-          "r4_1": "Nach unten (Alt+Unten)",
-          "r4_2": "Wartet...",
-          "r4_3": "Übersprungen",
-          "r4_4": "Fehler in Schritt",
-          "r4_10": "Ausprobieren →",
-          "r4_5": "Kopiert!",
-          "r4_6": "Link kopiert!",
-          "r4_7": "Gespeichert!",
-          "r4_8": "Jemand hat diese Pipeline mit Ihnen geteilt. Fügen Sie oben Ihre Daten ein, um sie auszuführen."
         }
       },
       "timestamp-converter": {
@@ -1999,14 +1815,6 @@ export default {
           "r4_20": "Array"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "Informe a janela de contexto do modelo"
-        },
-        "js": {
-          "r4_0": "Falha ao copiar: o navegador bloqueou o acesso à área de transferência."
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "Copiado!",
@@ -2099,21 +1907,6 @@ export default {
       "wireguard-config": {
         "js": {
           "r4_0": "PublicKey desta PrivateKey:"
-        }
-      },
-      "pipe": {
-        "js": {
-          "r4_9": "Nenhuma ferramenta corresponde",
-          "r4_0": "Mover para cima (Alt+Cima)",
-          "r4_1": "Mover para baixo (Alt+Baixo)",
-          "r4_2": "Aguardando...",
-          "r4_3": "Ignorada",
-          "r4_4": "Erro na etapa",
-          "r4_10": "Experimente →",
-          "r4_5": "Copiado!",
-          "r4_6": "Link copiado!",
-          "r4_7": "Salvo!",
-          "r4_8": "Alguém compartilhou este pipeline com você. Cole seus dados acima para executá-lo."
         }
       },
       "timestamp-converter": {
@@ -2241,14 +2034,6 @@ export default {
           "r4_20": "Mảng"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "Nhập cửa sổ ngữ cảnh của mô hình"
-        },
-        "js": {
-          "r4_0": "Sao chép thất bại: trình duyệt đã chặn quyền truy cập bộ nhớ tạm."
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "Đã sao chép!",
@@ -2341,21 +2126,6 @@ export default {
       "wireguard-config": {
         "js": {
           "r4_0": "PublicKey của PrivateKey này:"
-        }
-      },
-      "pipe": {
-        "js": {
-          "r4_9": "Không có công cụ nào khớp",
-          "r4_0": "Chuyển lên (Alt+Up)",
-          "r4_1": "Chuyển xuống (Alt+Down)",
-          "r4_2": "Đang chờ...",
-          "r4_3": "Đã bỏ qua",
-          "r4_4": "Lỗi ở bước",
-          "r4_10": "Thử ngay →",
-          "r4_5": "Đã sao chép!",
-          "r4_6": "Đã sao chép liên kết!",
-          "r4_7": "Đã lưu!",
-          "r4_8": "Có người đã chia sẻ pipeline này với bạn. Dán dữ liệu ở trên để chạy."
         }
       },
       "timestamp-converter": {

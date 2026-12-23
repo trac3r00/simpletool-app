@@ -9,7 +9,7 @@ import {
   RETIRED_BLOG_REDIRECTS,
 } from "./blog.js";
 import { ALLOW_SLOT_KEYS, DENY_AD_PATHS, LEGAL_AD_PATHS } from "../utils/ads.js";
-import { TOOLS } from "../utils/tool-registry.js";
+import { getToolsForEnvironment, TOOLS } from "../utils/tool-registry.js";
 import { handlersById } from "../routes/_handlers.js";
 
 const LANGS = Object.keys(SUPPORTED_LANGUAGES);
@@ -312,6 +312,13 @@ describe("catalog freeze guard", () => {
     // 52 → 50: repo-ops merge — public-repos-yml-builder,
     // public-repos-not-automation, and review-description-generator collapsed
     // into tabbed /repo-ops; old paths 301.
-    expect(TOOLS.map((tool) => tool.id)).toHaveLength(50);
+    // 50 → 48: token-counter and pipe retired by request on 2026-09-10;
+    // both former paths retain permanent redirects (see src/utils/redirects.js).
+    expect(TOOLS.map((tool) => tool.id)).toHaveLength(48);
+    // The home page states the count in every language.
+    const shown = getToolsForEnvironment(false).length;
+    for (const lang of LANGS) {
+      expect(t("home.trustCount", lang), lang).toMatch(new RegExp(`(^|\\D)${shown}(\\D|$)`));
+    }
   });
 });
