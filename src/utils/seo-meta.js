@@ -201,11 +201,6 @@ export const SEO_META = {
     description:
       "Paste raw email headers to check SPF, DKIM, and DMARC results, trace routing hops, and list embedded URLs for phishing triage. Free and analyzed in your browser.",
   },
-  "token-counter": {
-    title: "Token Counter Online - Exact GPT Tokens and LLM Cost",
-    description:
-      "Count tokens exactly for OpenAI models (o200k and cl100k), estimate Claude, Gemini, and Llama, check context window use, and price prompts with your own rates.",
-  },
   "prompt-template-builder": {
     title: "Prompt Template Builder - Reusable LLM Prompts",
     description:
@@ -240,10 +235,5 @@ export const SEO_META = {
     title: "Secret Scanner Online - Find Leaked API Keys and Tokens",
     description:
       "Scan text for leaked API keys, tokens, and passwords, then copy a redacted version that is safe to share. No ads on this page, and nothing leaves your browser.",
-  },
-  pipe: {
-    title: "Pipe Mode - Chain Developer Tools Together",
-    description:
-      "Chain tools into a pipeline, such as decode Base64 then format JSON, and run every step on the same input. Your data is processed in your browser, not on a server.",
   },
 };

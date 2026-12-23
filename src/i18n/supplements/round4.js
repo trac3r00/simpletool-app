@@ -63,14 +63,6 @@ export default {
           "r4_20": "Array"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "Enter the model's context window"
-        },
-        "js": {
-          "r4_0": "Copy failed: the browser blocked clipboard access."
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "Copied!",
@@ -303,14 +295,6 @@ export default {
           "r4_18": "추정치: 모든 설명과 직렬화한 inputSchema의 글자 수를 4로 나눈 값입니다. 실제 토크나이저와 클라이언트 구성에 따라 다릅니다.",
           "r4_19": "다른 스키마 참조",
           "r4_20": "배열"
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r4_0": "모델의 컨텍스트 창 크기를 입력하세요"
-        },
-        "js": {
-          "r4_0": "복사 실패: 브라우저가 클립보드 접근을 막았습니다."
         }
       },
       "review-description-generator": {
@@ -547,14 +531,6 @@ export default {
           "r4_20": "配列"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "モデルのコンテキストウィンドウを入力"
-        },
-        "js": {
-          "r4_0": "コピー失敗: ブラウザがクリップボードへのアクセスをブロックしました。"
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "コピーしました!",
@@ -787,14 +763,6 @@ export default {
           "r4_18": "Estimación: caracteres de cada descripción más su inputSchema serializado, divididos entre 4. Los tokenizadores reales y el formato del cliente varían.",
           "r4_19": "Hacer referencia a otro esquema",
           "r4_20": "Array"
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r4_0": "Introduce la ventana de contexto del modelo"
-        },
-        "js": {
-          "r4_0": "Error al copiar: el navegador bloqueó el acceso al portapapeles."
         }
       },
       "review-description-generator": {
@@ -1031,14 +999,6 @@ export default {
           "r4_20": "数组"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "输入模型的上下文窗口大小"
-        },
-        "js": {
-          "r4_0": "复制失败:浏览器阻止了剪贴板访问。"
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "已复制!",
@@ -1271,14 +1231,6 @@ export default {
           "r4_18": "估計值:每個描述及其序列化 inputSchema 的字元數除以 4。實際分詞器與用戶端包裝會有差異。",
           "r4_19": "參照另一個結構描述",
           "r4_20": "陣列"
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r4_0": "輸入模型的內容視窗大小"
-        },
-        "js": {
-          "r4_0": "複製失敗:瀏覽器封鎖了剪貼簿存取。"
         }
       },
       "review-description-generator": {
@@ -1515,14 +1467,6 @@ export default {
           "r4_20": "Tableau"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "Saisissez la fenêtre de contexte du modèle"
-        },
-        "js": {
-          "r4_0": "Échec de la copie : le navigateur a bloqué l'accès au presse-papiers."
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "Copié !",
@@ -1755,14 +1699,6 @@ export default {
           "r4_18": "Schätzung: Zeichen jeder Beschreibung plus ihres serialisierten inputSchema, geteilt durch 4. Echte Tokenizer und die Verpackung des Clients weichen ab.",
           "r4_19": "Auf ein anderes Schema verweisen",
           "r4_20": "Array"
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r4_0": "Kontextfenster des Modells eingeben"
-        },
-        "js": {
-          "r4_0": "Kopieren fehlgeschlagen: Der Browser hat den Zugriff auf die Zwischenablage blockiert."
         }
       },
       "review-description-generator": {
@@ -1999,14 +1935,6 @@ export default {
           "r4_20": "Array"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r4_0": "Informe a janela de contexto do modelo"
-        },
-        "js": {
-          "r4_0": "Falha ao copiar: o navegador bloqueou o acesso à área de transferência."
-        }
-      },
       "review-description-generator": {
         "js": {
           "r4_0": "Copiado!",
@@ -2239,14 +2167,6 @@ export default {
           "r4_18": "Ước tính: số ký tự của mọi mô tả cộng inputSchema đã tuần tự hóa, chia cho 4. Tokenizer thực tế và cách đóng gói của client sẽ khác.",
           "r4_19": "Tham chiếu tới schema khác",
           "r4_20": "Mảng"
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r4_0": "Nhập cửa sổ ngữ cảnh của mô hình"
-        },
-        "js": {
-          "r4_0": "Sao chép thất bại: trình duyệt đã chặn quyền truy cập bộ nhớ tạm."
         }
       },
       "review-description-generator": {

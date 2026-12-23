@@ -1312,16 +1312,6 @@ export default {
           "r65_2": "Parsing and analysis happen in your browser; the message you paste is not sent to our servers."
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "Help: Tokenization differs by model. This tool estimates tokens using byte/character heuristics; use it for planning and budgeting, not exact billing.",
-          "r65_1": "Help: If you don’t have an actual completion, set an expected output budget to estimate total cost.",
-          "r65_2": "Your text never leaves the browser. The exact OpenAI tokenizer file is fetched from this site only when an OpenAI model is selected and text is entered."
-        },
-        "js": {
-          "r65_0": "Exact count for raw text with the {encoding} encoding (gpt-tokenizer 4.1.0). Special tokens such as <|endoftext|> are counted as plain text; chat message formatting adds a few tokens per message."
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "e.g., A table with columns: finding | severity | fix",
@@ -2883,16 +2873,6 @@ export default {
           "r65_0": "도움말: 원본 이메일 소스(RFC 5322)를 붙여넣으세요. 대부분의 메일 앱에 ‘원본 보기’ 메뉴가 있습니다.",
           "r65_1": "원본 이메일 소스",
           "r65_2": "파싱과 분석은 브라우저에서 이루어지며, 붙여넣은 메시지는 서버로 전송되지 않습니다."
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r65_0": "도움말: 토큰화 방식은 모델마다 다릅니다. 이 도구는 바이트/문자 휴리스틱으로 토큰을 추정하므로 정확한 과금이 아니라 계획과 예산 수립용으로 사용하세요.",
-          "r65_1": "도움말: 실제 응답이 없다면 예상 출력 예산을 설정해 총비용을 추정하세요.",
-          "r65_2": "텍스트는 브라우저 밖으로 나가지 않습니다. 정확한 OpenAI 토크나이저 파일은 OpenAI 모델을 선택하고 텍스트를 입력했을 때만 이 사이트에서 받아옵니다."
-        },
-        "js": {
-          "r65_0": "{encoding} 인코딩으로 원본 텍스트를 정확히 센 값입니다(gpt-tokenizer 4.1.0). <|endoftext|> 같은 특수 토큰은 일반 텍스트로 세며, 채팅 메시지 형식은 메시지마다 토큰을 몇 개 더합니다."
         }
       },
       "prompt-template-builder": {
@@ -4458,16 +4438,6 @@ export default {
           "r65_2": "解析と分析はブラウザ内で行われ、貼り付けたメッセージはサーバーに送信されません。"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "ヘルプ: トークン化はモデルごとに異なります。このツールはバイト／文字のヒューリスティックで推定するため、正確な課金ではなく計画や予算づくりに使ってください。",
-          "r65_1": "ヘルプ: 実際の出力がない場合は、想定出力量を設定して総コストを見積もってください。",
-          "r65_2": "テキストはブラウザの外に出ません。正確な OpenAI トークナイザーファイルは、OpenAI モデルを選んでテキストを入力したときだけこのサイトから取得します。"
-        },
-        "js": {
-          "r65_0": "{encoding} エンコーディングによる生テキストの正確なカウントです（gpt-tokenizer 4.1.0）。<|endoftext|> などの特殊トークンは通常テキストとして数え、チャット形式ではメッセージごとに数トークン増えます。"
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "例: 列が finding | severity | fix の表",
@@ -6029,16 +5999,6 @@ export default {
           "r65_0": "Ayuda: Pega el código fuente del correo (RFC 5322). Muchos clientes tienen “Ver original / Mostrar código fuente”.",
           "r65_1": "Código fuente del correo",
           "r65_2": "El análisis se realiza en tu navegador; el mensaje que pegas no se envía a nuestros servidores."
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r65_0": "Ayuda: La tokenización varía según el modelo. Esta herramienta estima tokens con heurísticas de bytes/caracteres; úsala para planificar y presupuestar, no para facturación exacta.",
-          "r65_1": "Ayuda: Si no tienes una respuesta real, define un presupuesto de salida esperado para estimar el costo total.",
-          "r65_2": "Tu texto nunca sale del navegador. El archivo exacto del tokenizador de OpenAI se descarga de este sitio solo cuando eliges un modelo de OpenAI e introduces texto."
-        },
-        "js": {
-          "r65_0": "Recuento exacto del texto sin formato con la codificación {encoding} (gpt-tokenizer 4.1.0). Los tokens especiales como <|endoftext|> se cuentan como texto normal; el formato de mensajes de chat añade algunos tokens por mensaje."
         }
       },
       "prompt-template-builder": {
@@ -7604,16 +7564,6 @@ export default {
           "r65_2": "解析与分析在浏览器中完成；你粘贴的邮件不会发送到我们的服务器。"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "帮助：不同模型的分词方式不同。本工具用字节/字符启发式估算 token，适合规划和预算，不适合精确计费。",
-          "r65_1": "帮助：如果没有实际输出，可设置预期输出预算来估算总成本。",
-          "r65_2": "你的文本不会离开浏览器。只有在选择 OpenAI 模型并输入文本时，才会从本站获取精确的 OpenAI 分词器文件。"
-        },
-        "js": {
-          "r65_0": "使用 {encoding} 编码对原始文本的精确计数（gpt-tokenizer 4.1.0）。<|endoftext|> 等特殊 token 按普通文本计算；聊天消息格式每条会多出几个 token。"
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "例如：包含 finding | severity | fix 列的表格",
@@ -9175,16 +9125,6 @@ export default {
           "r65_0": "說明：貼上原始郵件原始碼（RFC 5322）。多數郵件軟體都有「檢視原始郵件」功能。",
           "r65_1": "原始郵件原始碼",
           "r65_2": "解析與分析在瀏覽器中完成；你貼上的郵件不會傳送到我們的伺服器。"
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r65_0": "說明：不同模型的斷詞方式不同。本工具以位元組／字元啟發式估算 token，適合規劃與預算，不適合精確計費。",
-          "r65_1": "說明：若沒有實際輸出，可設定預期輸出預算來估算總成本。",
-          "r65_2": "你的文字不會離開瀏覽器。只有在選擇 OpenAI 模型並輸入文字時，才會從本站取得精確的 OpenAI 斷詞器檔案。"
-        },
-        "js": {
-          "r65_0": "使用 {encoding} 編碼對原始文字的精確計數（gpt-tokenizer 4.1.0）。<|endoftext|> 等特殊 token 以一般文字計算；聊天訊息格式每則會多出幾個 token。"
         }
       },
       "prompt-template-builder": {
@@ -10750,16 +10690,6 @@ export default {
           "r65_2": "L'analyse se fait dans votre navigateur ; le message collé n'est pas envoyé à nos serveurs."
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "Aide : La tokenisation varie selon le modèle. Cet outil estime les tokens par heuristiques octets/caractères ; utilisez-le pour planifier et budgéter, pas pour une facturation exacte.",
-          "r65_1": "Aide : Sans réponse réelle, définissez un budget de sortie prévu pour estimer le coût total.",
-          "r65_2": "Votre texte ne quitte jamais le navigateur. Le fichier exact du tokenizer OpenAI n'est récupéré depuis ce site que si un modèle OpenAI est choisi et du texte saisi."
-        },
-        "js": {
-          "r65_0": "Décompte exact du texte brut avec l'encodage {encoding} (gpt-tokenizer 4.1.0). Les tokens spéciaux comme <|endoftext|> sont comptés comme du texte ; le format des messages de chat ajoute quelques tokens par message."
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "ex. : un tableau avec les colonnes finding | severity | fix",
@@ -12321,16 +12251,6 @@ export default {
           "r65_0": "Hilfe: Fügen Sie den Rohquelltext der E-Mail ein (RFC 5322). Viele Clients bieten „Original anzeigen“.",
           "r65_1": "E-Mail-Rohquelltext",
           "r65_2": "Parsing und Analyse laufen in Ihrem Browser; die eingefügte Nachricht wird nicht an unsere Server gesendet."
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r65_0": "Hilfe: Die Tokenisierung unterscheidet sich je Modell. Dieses Tool schätzt Tokens per Byte-/Zeichen-Heuristik; nutzen Sie es zur Planung und Budgetierung, nicht für exakte Abrechnung.",
-          "r65_1": "Hilfe: Ohne tatsächliche Antwort legen Sie ein erwartetes Ausgabebudget fest, um die Gesamtkosten zu schätzen.",
-          "r65_2": "Ihr Text verlässt nie den Browser. Die exakte OpenAI-Tokenizer-Datei wird nur von dieser Website geladen, wenn ein OpenAI-Modell gewählt und Text eingegeben ist."
-        },
-        "js": {
-          "r65_0": "Exakte Zählung für Rohtext mit der Kodierung {encoding} (gpt-tokenizer 4.1.0). Sondertokens wie <|endoftext|> zählen als normaler Text; das Chat-Nachrichtenformat fügt pro Nachricht einige Tokens hinzu."
         }
       },
       "prompt-template-builder": {
@@ -13896,16 +13816,6 @@ export default {
           "r65_2": "A análise acontece no seu navegador; a mensagem colada não é enviada aos nossos servidores."
         }
       },
-      "token-counter": {
-        "ui": {
-          "r65_0": "Ajuda: A tokenização varia por modelo. Esta ferramenta estima tokens com heurísticas de bytes/caracteres; use-a para planejar e orçar, não para cobrança exata.",
-          "r65_1": "Ajuda: Se não tiver uma resposta real, defina um orçamento de saída esperado para estimar o custo total.",
-          "r65_2": "Seu texto nunca sai do navegador. O arquivo exato do tokenizador da OpenAI é baixado deste site só quando um modelo OpenAI é escolhido e há texto."
-        },
-        "js": {
-          "r65_0": "Contagem exata do texto bruto com a codificação {encoding} (gpt-tokenizer 4.1.0). Tokens especiais como <|endoftext|> contam como texto comum; a formatação de mensagens de chat adiciona alguns tokens por mensagem."
-        }
-      },
       "prompt-template-builder": {
         "ui": {
           "r65_0": "ex.: uma tabela com as colunas finding | severity | fix",
@@ -15467,16 +15377,6 @@ export default {
           "r65_0": "Trợ giúp: Dán mã nguồn email thô (RFC 5322). Nhiều ứng dụng có mục “Xem bản gốc”.",
           "r65_1": "Mã nguồn email thô",
           "r65_2": "Việc phân tích diễn ra trong trình duyệt; thư bạn dán không được gửi đến máy chủ của chúng tôi."
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r65_0": "Trợ giúp: Cách tách token khác nhau theo mô hình. Công cụ này ước tính token bằng heuristic byte/ký tự; hãy dùng để lập kế hoạch và ngân sách, không phải tính phí chính xác.",
-          "r65_1": "Trợ giúp: Nếu chưa có phản hồi thực tế, hãy đặt ngân sách đầu ra dự kiến để ước tính tổng chi phí.",
-          "r65_2": "Văn bản của bạn không rời khỏi trình duyệt. Tệp tokenizer chính xác của OpenAI chỉ được tải từ trang này khi bạn chọn mô hình OpenAI và nhập văn bản."
-        },
-        "js": {
-          "r65_0": "Số đếm chính xác cho văn bản thô với mã hóa {encoding} (gpt-tokenizer 4.1.0). Token đặc biệt như <|endoftext|> được đếm như văn bản thường; định dạng tin nhắn chat thêm vài token mỗi tin."
         }
       },
       "prompt-template-builder": {

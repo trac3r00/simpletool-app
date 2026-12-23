@@ -304,18 +304,6 @@ export default {
           "r3_0": "Custom output format"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r3_0": "Model",
-          "r3_1": "Context window (tokens)",
-          "r3_2": "Model token count",
-          "r3_3": "Exact",
-          "r3_4": "Token boundaries",
-          "r3_5": "input tokens",
-          "r3_6": "Enter a context window to see usage.",
-          "r3_7": "Token boundaries are shown for exact (OpenAI) encodings once the tokenizer has loaded."
-        }
-      },
       "user-agent-decoder": {
         "ui": {
           "r3_0": "Copy JSON",
@@ -632,18 +620,6 @@ export default {
       "prompt-template-builder": {
         "ui": {
           "r3_0": "사용자 지정 출력 형식"
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r3_0": "모델",
-          "r3_1": "컨텍스트 창(토큰)",
-          "r3_2": "모델 토큰 수",
-          "r3_3": "정확히",
-          "r3_4": "토큰 경계",
-          "r3_5": "입력 토큰",
-          "r3_6": "사용량을 보려면 컨텍스트 창을 입력하세요.",
-          "r3_7": "토크나이저를 불러오면 정확한(OpenAI) 인코딩에 대해 토큰 경계를 보여 줍니다."
         }
       },
       "user-agent-decoder": {
@@ -964,18 +940,6 @@ export default {
           "r3_0": "カスタム出力形式"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r3_0": "モデル",
-          "r3_1": "コンテキストウィンドウ(トークン)",
-          "r3_2": "モデルのトークン数",
-          "r3_3": "完全一致",
-          "r3_4": "トークンの境界",
-          "r3_5": "入力トークン",
-          "r3_6": "使用量を見るにはコンテキストウィンドウを入力してください。",
-          "r3_7": "トークナイザーの読み込み後、正確な(OpenAI)エンコーディングでトークンの境界を表示します。"
-        }
-      },
       "user-agent-decoder": {
         "ui": {
           "r3_0": "JSONをコピー",
@@ -1292,18 +1256,6 @@ export default {
       "prompt-template-builder": {
         "ui": {
           "r3_0": "Formato de salida personalizado"
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r3_0": "Modelo",
-          "r3_1": "Ventana de contexto (tokens)",
-          "r3_2": "Recuento de tokens del modelo",
-          "r3_3": "Exacto",
-          "r3_4": "Límites de tokens",
-          "r3_5": "tokens de entrada",
-          "r3_6": "Introduce una ventana de contexto para ver el uso.",
-          "r3_7": "Los límites de tokens se muestran para codificaciones exactas (OpenAI) cuando se carga el tokenizador."
         }
       },
       "user-agent-decoder": {
@@ -1624,18 +1576,6 @@ export default {
           "r3_0": "自定义输出格式"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r3_0": "模型",
-          "r3_1": "上下文窗口(token)",
-          "r3_2": "模型 token 数",
-          "r3_3": "精确",
-          "r3_4": "token 边界",
-          "r3_5": "输入 token",
-          "r3_6": "输入上下文窗口大小即可查看用量。",
-          "r3_7": "分词器加载完成后,会为精确(OpenAI)编码显示 token 边界。"
-        }
-      },
       "user-agent-decoder": {
         "ui": {
           "r3_0": "复制 JSON",
@@ -1952,18 +1892,6 @@ export default {
       "prompt-template-builder": {
         "ui": {
           "r3_0": "自訂輸出格式"
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r3_0": "模型",
-          "r3_1": "內容視窗(token)",
-          "r3_2": "模型 token 數",
-          "r3_3": "完全相符",
-          "r3_4": "token 邊界",
-          "r3_5": "輸入 token",
-          "r3_6": "輸入內容視窗大小即可查看用量。",
-          "r3_7": "分詞器載入完成後,會為精確(OpenAI)編碼顯示 token 邊界。"
         }
       },
       "user-agent-decoder": {
@@ -2284,18 +2212,6 @@ export default {
           "r3_0": "Format de sortie personnalisé"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r3_0": "Modèle",
-          "r3_1": "Fenêtre de contexte (tokens)",
-          "r3_2": "Nombre de tokens du modèle",
-          "r3_3": "Exact",
-          "r3_4": "Limites des tokens",
-          "r3_5": "tokens d'entrée",
-          "r3_6": "Saisissez une fenêtre de contexte pour voir l'utilisation.",
-          "r3_7": "Les limites des tokens s'affichent pour les encodages exacts (OpenAI) une fois le tokenizer chargé."
-        }
-      },
       "user-agent-decoder": {
         "ui": {
           "r3_0": "Copier le JSON",
@@ -2612,18 +2528,6 @@ export default {
       "prompt-template-builder": {
         "ui": {
           "r3_0": "Eigenes Ausgabeformat"
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r3_0": "Modell",
-          "r3_1": "Kontextfenster (Tokens)",
-          "r3_2": "Token-Anzahl des Modells",
-          "r3_3": "Exakt",
-          "r3_4": "Token-Grenzen",
-          "r3_5": "Eingabe-Tokens",
-          "r3_6": "Geben Sie ein Kontextfenster ein, um die Auslastung zu sehen.",
-          "r3_7": "Token-Grenzen werden für exakte (OpenAI-)Kodierungen angezeigt, sobald der Tokenizer geladen ist."
         }
       },
       "user-agent-decoder": {
@@ -2944,18 +2848,6 @@ export default {
           "r3_0": "Formato de saída personalizado"
         }
       },
-      "token-counter": {
-        "ui": {
-          "r3_0": "Modelo",
-          "r3_1": "Janela de contexto (tokens)",
-          "r3_2": "Contagem de tokens do modelo",
-          "r3_3": "Exato",
-          "r3_4": "Limites de tokens",
-          "r3_5": "tokens de entrada",
-          "r3_6": "Informe uma janela de contexto para ver o uso.",
-          "r3_7": "Os limites de tokens aparecem para codificações exatas (OpenAI) depois que o tokenizador carrega."
-        }
-      },
       "user-agent-decoder": {
         "ui": {
           "r3_0": "Copiar JSON",
@@ -3272,18 +3164,6 @@ export default {
       "prompt-template-builder": {
         "ui": {
           "r3_0": "Định dạng đầu ra tùy chỉnh"
-        }
-      },
-      "token-counter": {
-        "ui": {
-          "r3_0": "Mô hình",
-          "r3_1": "Cửa sổ ngữ cảnh (token)",
-          "r3_2": "Số token của mô hình",
-          "r3_3": "Chính xác",
-          "r3_4": "Ranh giới token",
-          "r3_5": "token đầu vào",
-          "r3_6": "Nhập cửa sổ ngữ cảnh để xem mức sử dụng.",
-          "r3_7": "Ranh giới token được hiển thị cho các bộ mã hóa chính xác (OpenAI) sau khi tokenizer tải xong."
         }
       },
       "user-agent-decoder": {
