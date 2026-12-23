@@ -2,7 +2,7 @@
 import { describe, expect, it } from "vitest";
 import { handlersById } from "./_handlers.js";
 import { getToolsForEnvironment } from "../utils/tool-registry.js";
-import { SEO_META } from "../utils/seo-meta.js";
+import { KO_SEO_META, SEO_META } from "../utils/seo-meta.js";
 
 const productionTools = getToolsForEnvironment(false);
 
@@ -27,6 +27,26 @@ describe("search metadata (report P0-2)", () => {
       expect(description.length).toBeGreaterThanOrEqual(110);
       expect(description.length).toBeLessThanOrEqual(170);
       expect(description).not.toMatch(/["<>]/);
+    },
+  );
+});
+
+// A Hangul syllable takes the room of two Latin letters in a search result.
+const width = (text) =>
+  [...text].reduce((sum, char) => sum + (/[\u3000-\u9fff\uac00-\ud7af]/.test(char) ? 2 : 1), 0);
+
+describe("Korean search metadata", () => {
+  it.each(Object.entries(KO_SEO_META))(
+    "%s fits a search result and heads its Korean page",
+    async (id, { title, description }) => {
+      expect(width(title)).toBeLessThanOrEqual(66);
+      expect(width(description)).toBeGreaterThanOrEqual(110);
+      expect(width(description)).toBeLessThanOrEqual(170);
+      expect(description).not.toMatch(/["<>]/);
+      const tool = productionTools.find((one) => one.id === id);
+      const html = await render({ ...tool, path: `${tool.path}?lang=ko` });
+      expect(html).toContain(`<title>${title} | SimpleTool</title>`);
+      expect(html).toContain(`<meta name="description" content="${description}">`);
     },
   );
 });
