@@ -4,6 +4,7 @@
  */
 
 import { respondHTML, respondJSON } from "../utils/respond.js";
+import { KO_SEO_META } from "../utils/seo-meta.js";
 import {
   createPageTemplate,
   createCheatsheet,
@@ -783,6 +784,7 @@ function renderSamlDecoderPage(lang = DEFAULT_LANGUAGE) {
   return createPageTemplate({
     title,
     description,
+    ...(currentLang === "ko" && KO_SEO_META["saml-decoder"]),
     path: "/saml-decoder",
     content,
     scripts: script,
