@@ -1,5 +1,5 @@
 /**
- * Search-facing <title> and meta description per tool (English pages only).
+ * Search-facing <title> and meta description per tool, separate from UI labels.
  *
  * Why this exists (improvement report 2026-11-05, P0-2/P0-3): the registry
  * `name` doubles as the on-page H1 and nav label, so it stays short. Search
@@ -10,6 +10,19 @@
  * appends " | SimpleTool". Every claim must be true of the shipped tool;
  * src/utils/seo-meta.test.js enforces coverage and length.
  */
+export const KO_SEO_META = {
+  caffeinate: {
+    title: "Caffeinate - 브라우저에서 화면 꺼짐 방지",
+    description:
+      "발표하거나 긴 글을 읽을 때 화면이 꺼지지 않도록 합니다. 화면 잠금 방지 기능을 지원하는 브라우저에서 이 탭을 화면에 띄워 두세요.",
+  },
+  "saml-decoder": {
+    title: "SAML 디코더 - Base64로 인코딩한 SAML 응답과 요청을 XML로 보기",
+    description:
+      "SAML 응답이나 요청을 붙여 넣으면 브라우저에서 Base64를 디코딩합니다. 서버에 전송하지 않고 XML 원문과 발급자, 대상, 유효 기간을 확인할 수 있습니다.",
+  },
+};
+
 export const SEO_META = {
   "json-formatter": {
     title: "JSON Formatter & Validator Online - Repair, Beautify, Minify",

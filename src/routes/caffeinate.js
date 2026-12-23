@@ -1,4 +1,5 @@
 import { respondHTML } from "../utils/respond.js";
+import { KO_SEO_META } from "../utils/seo-meta.js";
 import { createPageTemplate, createToolHeader } from "../utils/common-ui.js";
 import {
   DEFAULT_LANGUAGE,
@@ -454,6 +455,7 @@ function renderCaffeinatePage(lang = DEFAULT_LANGUAGE) {
     description:
       translation?.desc ||
       "Keep your device screen awake using the Wake Lock API. No downloads, fully client-side.",
+    ...(currentLang === "ko" && KO_SEO_META.caffeinate),
     content,
     path: "/caffeinate",
     lang: currentLang,
