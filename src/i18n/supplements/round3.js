@@ -222,25 +222,6 @@ export default {
           "r3_2": "Prefer TOML for application-level configuration files to provide a clean and obvious interface for end-users who might need to edit them manually."
         }
       },
-      "pipe": {
-        "ui": {
-          "r3_0": "Search tools...",
-          "r3_1": "Paste your data here, or try a recipe below...",
-          "r3_2": "Share pipeline (no data included)",
-          "r3_3": "Save to browser",
-          "r3_4": "Clear pipeline",
-          "r3_5": "Share",
-          "r3_6": "Save",
-          "r3_7": "Clear",
-          "r3_8": "+ Add Step",
-          "r3_9": "Copy",
-          "r3_10": "Download",
-          "r3_11": "Input",
-          "r3_12": "Final Output",
-          "r3_13": "Try a recipe",
-          "r3_14": "Add a step"
-        }
-      },
       "public-repos-not-automation": {
         "ui": {
           "r3_0": "maintainers"
@@ -538,25 +519,6 @@ export default {
           "r3_0": "들여쓰기",
           "r3_1": "간단한 설정 — Cargo.toml, pyproject.toml, Hugo",
           "r3_2": "최종 사용자가 직접 편집할 수 있는 애플리케이션 설정 파일에는 깔끔하고 명확한 TOML을 권장합니다."
-        }
-      },
-      "pipe": {
-        "ui": {
-          "r3_0": "도구 검색...",
-          "r3_1": "여기에 데이터를 붙여 넣거나 아래 레시피를 사용해 보세요...",
-          "r3_2": "파이프라인 공유(데이터는 포함되지 않음)",
-          "r3_3": "브라우저에 저장",
-          "r3_4": "파이프라인 지우기",
-          "r3_5": "공유",
-          "r3_6": "저장",
-          "r3_7": "지우기",
-          "r3_8": "+ 단계 추가",
-          "r3_9": "복사",
-          "r3_10": "다운로드",
-          "r3_11": "입력",
-          "r3_12": "최종 출력",
-          "r3_13": "레시피 사용해 보기",
-          "r3_14": "단계 추가"
         }
       },
       "public-repos-not-automation": {
@@ -858,25 +820,6 @@ export default {
           "r3_2": "エンドユーザーが手で編集する可能性のあるアプリケーション設定ファイルには、すっきりして分かりやすいTOMLをおすすめします。"
         }
       },
-      "pipe": {
-        "ui": {
-          "r3_0": "ツールを検索...",
-          "r3_1": "ここにデータを貼り付けるか、下のレシピを試してください...",
-          "r3_2": "パイプラインを共有(データは含まれません)",
-          "r3_3": "ブラウザに保存",
-          "r3_4": "パイプラインをクリア",
-          "r3_5": "共有",
-          "r3_6": "保存",
-          "r3_7": "クリア",
-          "r3_8": "+ ステップを追加",
-          "r3_9": "コピー",
-          "r3_10": "ダウンロード",
-          "r3_11": "入力",
-          "r3_12": "最終出力",
-          "r3_13": "レシピを試す",
-          "r3_14": "ステップを追加"
-        }
-      },
       "public-repos-not-automation": {
         "ui": {
           "r3_0": "maintainers"
@@ -1174,25 +1117,6 @@ export default {
           "r3_0": "Sangría",
           "r3_1": "Configuraciones sencillas — Cargo.toml, pyproject.toml, Hugo",
           "r3_2": "Prefiere TOML para archivos de configuración de aplicaciones, ya que ofrece una interfaz limpia y evidente a usuarios finales que quizá tengan que editarlos a mano."
-        }
-      },
-      "pipe": {
-        "ui": {
-          "r3_0": "Buscar herramientas...",
-          "r3_1": "Pega tus datos aquí o prueba una receta de abajo...",
-          "r3_2": "Compartir la canalización (sin datos)",
-          "r3_3": "Guardar en el navegador",
-          "r3_4": "Borrar la canalización",
-          "r3_5": "Compartir",
-          "r3_6": "Guardar",
-          "r3_7": "Borrar",
-          "r3_8": "+ Añadir paso",
-          "r3_9": "Copiar",
-          "r3_10": "Descargar",
-          "r3_11": "Entrada",
-          "r3_12": "Salida final",
-          "r3_13": "Prueba una receta",
-          "r3_14": "Añadir un paso"
         }
       },
       "public-repos-not-automation": {
@@ -1494,25 +1418,6 @@ export default {
           "r3_2": "应用级配置文件建议使用 TOML,让可能需要手动编辑的最终用户面对清晰直观的格式。"
         }
       },
-      "pipe": {
-        "ui": {
-          "r3_0": "搜索工具...",
-          "r3_1": "在此粘贴数据,或试试下面的示例流程...",
-          "r3_2": "分享流水线(不含数据)",
-          "r3_3": "保存到浏览器",
-          "r3_4": "清除流水线",
-          "r3_5": "分享",
-          "r3_6": "保存",
-          "r3_7": "清除",
-          "r3_8": "+ 添加步骤",
-          "r3_9": "复制",
-          "r3_10": "下载",
-          "r3_11": "输入",
-          "r3_12": "最终输出",
-          "r3_13": "试试示例流程",
-          "r3_14": "添加步骤"
-        }
-      },
       "public-repos-not-automation": {
         "ui": {
           "r3_0": "maintainers"
@@ -1810,25 +1715,6 @@ export default {
           "r3_0": "縮排",
           "r3_1": "簡單設定 — Cargo.toml、pyproject.toml、Hugo",
           "r3_2": "應用程式層級的設定檔建議使用 TOML,讓可能需要手動編輯的終端使用者面對清楚直觀的格式。"
-        }
-      },
-      "pipe": {
-        "ui": {
-          "r3_0": "搜尋工具...",
-          "r3_1": "在此貼上資料,或試試下方的範例流程...",
-          "r3_2": "分享管線(不含資料)",
-          "r3_3": "儲存到瀏覽器",
-          "r3_4": "清除管線",
-          "r3_5": "分享",
-          "r3_6": "儲存",
-          "r3_7": "清除",
-          "r3_8": "+ 新增步驟",
-          "r3_9": "複製",
-          "r3_10": "下載",
-          "r3_11": "輸入",
-          "r3_12": "最終輸出",
-          "r3_13": "試試範例流程",
-          "r3_14": "新增步驟"
         }
       },
       "public-repos-not-automation": {
@@ -2130,25 +2016,6 @@ export default {
           "r3_2": "Privilégiez TOML pour les fichiers de configuration d'application : il offre une interface claire et évidente aux utilisateurs qui devront peut-être les modifier à la main."
         }
       },
-      "pipe": {
-        "ui": {
-          "r3_0": "Rechercher des outils...",
-          "r3_1": "Collez vos données ici, ou essayez une recette ci-dessous...",
-          "r3_2": "Partager le pipeline (sans les données)",
-          "r3_3": "Enregistrer dans le navigateur",
-          "r3_4": "Effacer le pipeline",
-          "r3_5": "Partager",
-          "r3_6": "Enregistrer",
-          "r3_7": "Effacer",
-          "r3_8": "+ Ajouter une étape",
-          "r3_9": "Copier",
-          "r3_10": "Télécharger",
-          "r3_11": "Entrée",
-          "r3_12": "Sortie finale",
-          "r3_13": "Essayer une recette",
-          "r3_14": "Ajouter une étape"
-        }
-      },
       "public-repos-not-automation": {
         "ui": {
           "r3_0": "maintainers"
@@ -2446,25 +2313,6 @@ export default {
           "r3_0": "Einrückung",
           "r3_1": "Einfache Konfigurationen — Cargo.toml, pyproject.toml, Hugo",
           "r3_2": "Verwenden Sie für Konfigurationsdateien von Anwendungen bevorzugt TOML: Es bietet Endnutzern, die sie vielleicht von Hand bearbeiten, eine klare und eindeutige Oberfläche."
-        }
-      },
-      "pipe": {
-        "ui": {
-          "r3_0": "Tools durchsuchen...",
-          "r3_1": "Daten hier einfügen oder unten ein Rezept ausprobieren...",
-          "r3_2": "Pipeline teilen (ohne Daten)",
-          "r3_3": "Im Browser speichern",
-          "r3_4": "Pipeline leeren",
-          "r3_5": "Teilen",
-          "r3_6": "Speichern",
-          "r3_7": "Leeren",
-          "r3_8": "+ Schritt hinzufügen",
-          "r3_9": "Kopieren",
-          "r3_10": "Herunterladen",
-          "r3_11": "Eingabe",
-          "r3_12": "Endausgabe",
-          "r3_13": "Rezept ausprobieren",
-          "r3_14": "Schritt hinzufügen"
         }
       },
       "public-repos-not-automation": {
@@ -2766,25 +2614,6 @@ export default {
           "r3_2": "Prefira TOML para arquivos de configuração de aplicações, oferecendo uma interface limpa e óbvia para usuários finais que talvez precisem editá-los à mão."
         }
       },
-      "pipe": {
-        "ui": {
-          "r3_0": "Pesquisar ferramentas...",
-          "r3_1": "Cole seus dados aqui ou experimente uma receita abaixo...",
-          "r3_2": "Compartilhar pipeline (sem os dados)",
-          "r3_3": "Salvar no navegador",
-          "r3_4": "Limpar pipeline",
-          "r3_5": "Compartilhar",
-          "r3_6": "Salvar",
-          "r3_7": "Limpar",
-          "r3_8": "+ Adicionar etapa",
-          "r3_9": "Copiar",
-          "r3_10": "Baixar",
-          "r3_11": "Entrada",
-          "r3_12": "Saída final",
-          "r3_13": "Experimente uma receita",
-          "r3_14": "Adicionar uma etapa"
-        }
-      },
       "public-repos-not-automation": {
         "ui": {
           "r3_0": "maintainers"
@@ -3082,25 +2911,6 @@ export default {
           "r3_0": "Thụt lề",
           "r3_1": "Cấu hình đơn giản — Cargo.toml, pyproject.toml, Hugo",
           "r3_2": "Nên dùng TOML cho tệp cấu hình ứng dụng để người dùng cuối có thể phải sửa tay thấy một giao diện gọn và rõ ràng."
-        }
-      },
-      "pipe": {
-        "ui": {
-          "r3_0": "Tìm công cụ...",
-          "r3_1": "Dán dữ liệu vào đây, hoặc thử một công thức bên dưới...",
-          "r3_2": "Chia sẻ pipeline (không kèm dữ liệu)",
-          "r3_3": "Lưu vào trình duyệt",
-          "r3_4": "Xóa pipeline",
-          "r3_5": "Chia sẻ",
-          "r3_6": "Lưu",
-          "r3_7": "Xóa",
-          "r3_8": "+ Thêm bước",
-          "r3_9": "Sao chép",
-          "r3_10": "Tải xuống",
-          "r3_11": "Đầu vào",
-          "r3_12": "Đầu ra cuối cùng",
-          "r3_13": "Thử một công thức",
-          "r3_14": "Thêm một bước"
         }
       },
       "public-repos-not-automation": {

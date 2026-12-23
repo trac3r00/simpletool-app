@@ -42,9 +42,6 @@
    "r4_1": "Generating…",
    "r4_0": "Cannot verify:"
   },
-  "token-counter": {
-   "r4_0": "Copy failed: the browser blocked clipboard access."
-  },
   "uuid-generator": {
    "r4_0": "Click to copy"
   },
@@ -69,19 +66,6 @@
   },
   "wireguard-config": {
    "r4_0": "PublicKey for this PrivateKey:"
-  },
-  "pipe": {
-   "r4_9": "No tools match",
-   "r4_0": "Move up (Alt+Up)",
-   "r4_1": "Move down (Alt+Down)",
-   "r4_2": "Waiting...",
-   "r4_3": "Skipped",
-   "r4_4": "Error in step",
-   "r4_10": "Try it →",
-   "r4_5": "Copied!",
-   "r4_6": "Link copied!",
-   "r4_7": "Saved!",
-   "r4_8": "Someone shared this pipeline with you. Paste your data above to run it."
   },
   "timestamp-converter": {
    "r4_0": "This looks like a timestamp in",
@@ -148,9 +132,6 @@
    "r4_18": "Estimate: characters of every description plus its serialised inputSchema, divided by 4. Real tokenizers and client framing differ.",
    "r4_19": "Reference another schema",
    "r4_20": "Array"
-  },
-  "token-counter": {
-   "r4_0": "Enter the model's context window"
   }
  },
  "existing": {

@@ -247,12 +247,38 @@ let opened = false;
 
 async function visit(url) {
   // `open location` for the first page so a document exists to navigate.
-  await osa(
-    opened
-      ? `tell application "Safari" to set URL of document 1 to "${url}"`
-      : `tell application "Safari" to open location "${url}"`,
-  );
+  try {
+    await osa(
+      opened
+        ? `tell application "Safari" to set URL of document 1 to "${url}"`
+        : `tell application "Safari" to open location "${url}"`,
+    );
+  } catch (error) {
+    // This ends the run: do not leave the smoke tab behind.
+    await closeSmokeTabs();
+    throw error;
+  }
   opened = true;
+}
+
+// Closing our tabs is housekeeping, not a launch or navigation step: warn on
+// failure instead of letting it throw past the verdict.
+async function closeSmokeTabs() {
+  try {
+    await osa(
+      `tell application "Safari"
+       repeat with w in windows
+         set i to (count of tabs of w)
+         repeat while i > 0
+           if URL of tab i of w contains "localhost:${PORT}" then close tab i of w
+           set i to i - 1
+         end repeat
+       end repeat
+     end tell`,
+    );
+  } catch (e) {
+    console.warn(`warning: could not close smoke tabs: ${e.message}`);
+  }
 }
 
 /** Waits for a report to land, rather than assuming a fixed settle is enough. */
@@ -323,23 +349,7 @@ for (const [i, tool] of targets.entries()) {
 }
 
 server.close();
-// Closing our tabs is housekeeping, not a launch or navigation step: warn on
-// failure instead of letting it throw past the verdict below.
-try {
-  await osa(
-    `tell application "Safari"
-       repeat with w in windows
-         set i to (count of tabs of w)
-         repeat while i > 0
-           if URL of tab i of w contains "localhost:${PORT}" then close tab i of w
-           set i to i - 1
-         end repeat
-       end repeat
-     end tell`,
-  );
-} catch (e) {
-  console.warn(`warning: could not close smoke tabs: ${e.message}`);
-}
+await closeSmokeTabs();
 
 // 3. Verdict.
 const failures = [];
