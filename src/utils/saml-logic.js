@@ -92,10 +92,15 @@ export function diagnoseSaml(fields, nowMs, expected) {
         detail: "Expected SP entity ID " + entityId + " but the request Issuer is " + fields.issuer + ".",
       });
     }
-    if (!fields.acsUrl) {
+    if (fields.acsUrl && (fields.acsIndex || fields.acsIndex === 0)) {
+      out.push({
+        id: "acs-conflict", severity: "error", title: "Conflicting ACS selectors",
+        detail: "Specify either AssertionConsumerServiceURL or AssertionConsumerServiceIndex, not both.",
+      });
+    } else if (!fields.acsUrl) {
       out.push({
         id: "acs-unavailable", severity: "warning", title: "No explicit ACS URL",
-        detail: fields.acsIndex
+        detail: fields.acsIndex || fields.acsIndex === 0
           ? "Look up ACS index " + fields.acsIndex + " in the SP metadata before comparing URLs."
           : "Check the default ACS in the SP metadata. Destination points to the IdP, not the ACS.",
       });

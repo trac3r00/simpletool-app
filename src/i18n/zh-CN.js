@@ -1428,7 +1428,7 @@ export default {
         heading1: "什么是 SAML？",
         p1: "安全断言标记语言（SAML）是一种基于 XML 的开放标准，用于在各方之间交换身份验证和授权数据，特别是在身份提供方（IdP）与服务提供方（SP）之间。SAML 是许多企业单点登录（SSO）解决方案的核心，让用户可以使用一套凭据访问多个应用程序。最常用的版本是 SAML 2.0，它使用包含断言的安全令牌，在 IdP 与 SP 之间传递关于主体的信息。",
         heading2: "如何使用此工具",
-        p2: "将 Base64 编码的 SAMLResponse 或原始 XML 粘贴到输入框中。如果要解码 Redirect 绑定的载荷，请切换“尝试解压”选项。点击解码响应以解析消息。在快速摘要中查看签发者、主题和有效性状态。在属性表中查看解码后的用户属性。使用标签页查看格式化 XML、断言详情，或声明的 JSON 表示形式。 <br><br>对于 AuthnRequest，请将 SP 回调地址与 AssertionConsumerServiceURL 比较，而非 Destination。若未提供地址，请在 SP 元数据中查找指定索引对应的 ACS 或默认 ACS。",
+        p2: "粘贴包含 SAMLRequest 的重定向 URL、SAMLResponse 表单字段、Base64 字符串或原始 XML。如果要解码 Redirect 绑定的载荷，请切换“尝试解压”选项。点击解码响应以解析消息。在快速摘要中查看签发者、主题和有效性状态。在属性表中查看解码后的用户属性。使用标签页查看格式化 XML、断言详情，或声明的 JSON 表示形式。 <br><br>对于 AuthnRequest，请将 SP 回调地址与 AssertionConsumerServiceURL 比较，而非 Destination。若未提供地址，请在 SP 元数据中查找指定索引对应的 ACS 或默认 ACS。",
         heading3: "常见使用场景",
         p3: "SSO 故障排查，通过检查断言是否过期或受众是否不匹配来诊断用户无法登录的原因。集成测试，验证您的身份提供方是否发送了正确的属性。安全审计，检查原始 XML 以确保断言已正确签名。开发调试，在服务提供方集成过程中快速查看 SAML 消息的内容。",
         heading4: "专业提示",
