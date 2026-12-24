@@ -249,7 +249,8 @@ function renderSamlDecoderPage(lang = DEFAULT_LANGUAGE) {
             title: "How to Use This Tool",
             content: `
             <ol>
-              <li><strong>Paste your payload:</strong> Copy the Base64-encoded SAMLResponse or raw XML and paste it into the input field.</li>
+              <li><strong>Paste your payload:</strong> Use a SAMLRequest redirect URL, a SAMLResponse form field, Base64, or raw XML.</li>
+              <li><strong>Check the callback:</strong> In an AuthnRequest, Destination is the identity provider’s sign-in endpoint. Compare the service provider’s ACS URL with AssertionConsumerServiceURL instead. If the request only gives an index, look up that index in the service provider’s metadata. In a response, check Destination and Recipient against the ACS URL.</li>
               <li><strong>Configure options:</strong> Toggle "Attempt to inflate" if you are decoding a Redirect binding payload (which is often compressed).</li>
               <li><strong>Decode:</strong> Click "Decode response" to parse the message.</li>
               <li><strong>Review Summary:</strong> Check the "Quick summary" for the Issuer, Subject, and validity status.</li>
@@ -531,12 +532,19 @@ function renderSamlDecoderPage(lang = DEFAULT_LANGUAGE) {
 
         function extractKeyFields(doc) {
           var root = doc.documentElement;
+          var isAuthnRequest = root.localName === 'AuthnRequest';
+          var requestIssuer = isAuthnRequest && Array.from(root.children).find(function (el) {
+            return el.localName === 'Issuer';
+          });
           var nameIds = findElements(doc, 'NameID');
           var audiences = findElements(doc, 'Audience').map(function (el) {
             return el.textContent.trim();
           }).filter(Boolean);
           return {
-            issuer: firstText(doc, 'Issuer'),
+            isAuthnRequest: isAuthnRequest,
+            acsUrl: getAttr(root, 'AssertionConsumerServiceURL'),
+            acsIndex: getAttr(root, 'AssertionConsumerServiceIndex'),
+            issuer: isAuthnRequest ? (requestIssuer ? requestIssuer.textContent.trim() : null) : firstText(doc, 'Issuer'),
             nameId: nameIds.length ? (nameIds[0].textContent.trim() || null) : null,
             nameIdFormat: nameIds.length ? getAttr(nameIds[0], 'Format') : null,
             audiences: audiences,
@@ -576,6 +584,7 @@ function renderSamlDecoderPage(lang = DEFAULT_LANGUAGE) {
           diagnosticsList.innerHTML = findings.map(function (f) {
             var tone = f.severity === 'error'
               ? 'border-error-200 dark:border-error-800 bg-error-50 dark:bg-error-900/30 text-error-700 dark:text-error-200'
+              : f.severity === 'info' ? 'border-border text-muted-foreground'
               : 'border-warning-200 dark:border-warning-800 bg-warning-50 dark:bg-warning-900/30 text-warning-700 dark:text-warning-200';
             return '<li class="rounded-lg border px-4 py-3 ' + tone + '" data-diagnostic="' + escapeHtml(f.id) + '">' +
               '<p class="font-semibold">' + escapeHtml(f.title) + '</p>' +

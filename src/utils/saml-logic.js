@@ -49,6 +49,15 @@ export function formatSamlKeyFields(fields) {
     var text = String(value).trim();
     return text ? text : "not present";
   }
+  if (fields.isAuthnRequest) {
+    return [
+      { label: "Issuer (SP)", value: show(fields.issuer) },
+      { label: "Destination (IdP)", value: show(fields.destination) },
+      { label: "AssertionConsumerServiceURL", value: show(fields.acsUrl) },
+      { label: "AssertionConsumerServiceIndex", value: show(fields.acsIndex) },
+      { label: "IssueInstant", value: show(fields.issueInstant) },
+    ];
+  }
   return [
     { label: "Issuer", value: show(fields.issuer) },
     { label: "NameID", value: show(fields.nameId) },
@@ -71,6 +80,37 @@ export function diagnoseSaml(fields, nowMs, expected) {
   var exp = expected || {};
   var entityId = (exp.entityId || "").trim();
   var acsUrl = (exp.acsUrl || "").trim();
+  if (fields.isAuthnRequest) {
+    if (entityId && !fields.issuer) {
+      out.push({
+        id: "issuer-unavailable", severity: "warning", title: "No request Issuer",
+        detail: "The SP entity ID cannot be compared without an Issuer.",
+      });
+    } else if (entityId && fields.issuer !== entityId) {
+      out.push({
+        id: "issuer-mismatch", severity: "error", title: "Request Issuer mismatch",
+        detail: "Expected SP entity ID " + entityId + " but the request Issuer is " + fields.issuer + ".",
+      });
+    }
+    if (acsUrl && !fields.acsUrl) {
+      out.push({
+        id: "acs-unavailable", severity: "warning", title: "No explicit ACS URL",
+        detail: fields.acsIndex
+          ? "Look up ACS index " + fields.acsIndex + " in the SP metadata before comparing URLs."
+          : "Check the default ACS in the SP metadata. Destination points to the IdP, not the ACS.",
+      });
+    } else if (acsUrl && fields.acsUrl !== acsUrl) {
+      out.push({
+        id: "acs-mismatch", severity: "error", title: "Request ACS URL mismatch",
+        detail: "Expected " + acsUrl + " but AssertionConsumerServiceURL is " + fields.acsUrl + ".",
+      });
+    }
+    out.push({
+      id: "request-scope", severity: "info", title: "AuthnRequest, not a response",
+      detail: "Destination is the IdP sign-in endpoint. This check does not verify XML or redirect signatures.",
+    });
+    return out;
+  }
   var nowIso = new Date(nowMs).toISOString();
 
   var win = checkSamlTimeWindow(fields.notBefore || null, fields.notOnOrAfter || null, nowMs);
