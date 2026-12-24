@@ -92,7 +92,7 @@ export function diagnoseSaml(fields, nowMs, expected) {
         detail: "Expected SP entity ID " + entityId + " but the request Issuer is " + fields.issuer + ".",
       });
     }
-    if (acsUrl && !fields.acsUrl) {
+    if (!fields.acsUrl) {
       out.push({
         id: "acs-unavailable", severity: "warning", title: "No explicit ACS URL",
         detail: fields.acsIndex
