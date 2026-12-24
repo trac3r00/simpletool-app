@@ -107,7 +107,7 @@ export const SEO_META = {
   "saml-decoder": {
     title: "SAML Decoder Online - Decode SAML Response and Request",
     description:
-      "Decode Base64 and deflated SAML responses and requests into readable XML, see key fields, and diagnose clock skew, audience, and destination errors. Nothing uploaded.",
+      "Decode a SAMLRequest URL or SAMLResponse into XML in your browser. Check the AuthnRequest ACS URL and issuer, or diagnose audience and expiry errors in responses.",
   },
   "oauth-debugger": {
     title: "PKCE Generator & OAuth 2.0 Debugger Online",
