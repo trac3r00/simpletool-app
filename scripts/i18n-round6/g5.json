@@ -2252,6 +2252,92 @@
         "de": "Name der Vorlage",
         "pt": "Nome da predefinição",
         "vi": "Tên mẫu đặt sẵn"
+      },
+      "btnSpinAgain": {
+        "en": "SPIN AGAIN",
+        "ko": "한 번 더",
+        "ja": "もう一度",
+        "es": "OTRA VEZ",
+        "zh-CN": "再转一次",
+        "zh-TW": "再轉一次",
+        "fr": "REJOUER",
+        "de": "NOCHMAL",
+        "pt": "DE NOVO",
+        "vi": "QUAY TIẾP"
+      }
+    },
+    "js": {
+      "statusReady": {
+        "en": "Ready to spin.",
+        "ko": "돌릴 준비가 되었습니다.",
+        "ja": "回す準備ができました。",
+        "es": "Listo para girar.",
+        "zh-CN": "可以开始旋转了。",
+        "zh-TW": "可以開始轉動了。",
+        "fr": "Prêt à tourner.",
+        "de": "Bereit zum Drehen.",
+        "pt": "Pronto para girar.",
+        "vi": "Sẵn sàng quay."
+      },
+      "statusSpinning": {
+        "en": "Spinning…",
+        "ko": "돌아가는 중…",
+        "ja": "回転中…",
+        "es": "Girando…",
+        "zh-CN": "旋转中…",
+        "zh-TW": "轉動中…",
+        "fr": "La roue tourne…",
+        "de": "Das Rad dreht sich…",
+        "pt": "Girando…",
+        "vi": "Đang quay…"
+      },
+      "statusTimed": {
+        "en": "Spinning. Press STOP to pick the winner.",
+        "ko": "돌아가는 중입니다. 정지를 눌러 당첨을 정하세요.",
+        "ja": "回転中です。ストップを押すと当選が決まります。",
+        "es": "Girando. Pulsa PARAR para elegir al ganador.",
+        "zh-CN": "旋转中。按“停止”选出获胜者。",
+        "zh-TW": "轉動中。按「停止」選出得獎者。",
+        "fr": "La roue tourne. Appuyez sur ARRÊTER pour désigner le gagnant.",
+        "de": "Das Rad dreht sich. Drücke STOPP, um den Gewinner zu ziehen.",
+        "pt": "Girando. Pressione PARAR para sortear o vencedor.",
+        "vi": "Đang quay. Nhấn DỪNG để chọn người thắng."
+      },
+      "statusPending": {
+        "en": "Winner: {name}. Next round starting…",
+        "ko": "당첨: {name}. 곧 다음 회차를 시작합니다…",
+        "ja": "当選: {name}。まもなく次のラウンドを始めます…",
+        "es": "Ganador: {name}. Empieza la siguiente ronda…",
+        "zh-CN": "获胜者：{name}。下一轮即将开始…",
+        "zh-TW": "得獎者：{name}。下一輪即將開始…",
+        "fr": "Gagnant : {name}. La manche suivante commence…",
+        "de": "Gewinner: {name}. Die nächste Runde startet gleich…",
+        "pt": "Vencedor: {name}. A próxima rodada vai começar…",
+        "vi": "Người thắng: {name}. Sắp bắt đầu vòng tiếp theo…"
+      },
+      "statusResult": {
+        "en": "Winner: {name}. Spin again when you are ready.",
+        "ko": "당첨: {name}. 준비되면 한 번 더 돌리세요.",
+        "ja": "当選: {name}。準備ができたら、もう一度回してください。",
+        "es": "Ganador: {name}. Vuelve a girar cuando quieras.",
+        "zh-CN": "获胜者：{name}。准备好后可再转一次。",
+        "zh-TW": "得獎者：{name}。準備好後可再轉一次。",
+        "fr": "Gagnant : {name}. Relancez quand vous voulez.",
+        "de": "Gewinner: {name}. Drehe erneut, wenn du bereit bist.",
+        "pt": "Vencedor: {name}. Gire de novo quando quiser.",
+        "vi": "Người thắng: {name}. Quay tiếp khi bạn sẵn sàng."
+      },
+      "statusWinner": {
+        "en": "Winner: {name}.",
+        "ko": "당첨: {name}.",
+        "ja": "当選: {name}。",
+        "es": "Ganador: {name}.",
+        "zh-CN": "获胜者：{name}。",
+        "zh-TW": "得獎者：{name}。",
+        "fr": "Gagnant : {name}.",
+        "de": "Gewinner: {name}.",
+        "pt": "Vencedor: {name}.",
+        "vi": "Người thắng: {name}."
       }
     }
   },

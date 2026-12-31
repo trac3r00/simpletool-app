@@ -48,11 +48,12 @@ function renderRouletteWheelPage(lang = "en") {
       .rw-confetti-canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 50%; pointer-events: none; z-index: 20; }
       .rw-pointer { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); z-index: 30; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3)); }
       .rw-pointer svg { width: 48px; height: 56px; }
-      .rw-center-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 25; width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); border: 4px solid white; box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.5), 0 0 0 1px rgba(0, 0, 0, 0.1) inset; color: white; font-weight: 800; font-size: 1.125rem; text-transform: uppercase; letter-spacing: 0.05em; cursor: pointer; transition: all 0.2s ease; display: flex; align-items: center; justify-content: center; }
+      .rw-center-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 25; width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); border: 4px solid white; box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.5), 0 0 0 1px rgba(0, 0, 0, 0.1) inset; color: white; font-weight: 800; font-size: 1.125rem; text-transform: uppercase; letter-spacing: 0.05em; cursor: pointer; transition: all 0.2s ease; display: flex; align-items: center; justify-content: center; text-align: center; line-height: 1.15; }
       .dark .rw-center-btn { border-color: #1e293b; box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.05) inset; }
-      .rw-center-btn:hover:not(:disabled) { transform: translate(-50%, -50%) scale(1.05); box-shadow: 0 15px 30px -5px rgba(99, 102, 241, 0.6), 0 0 0 1px rgba(0, 0, 0, 0.1) inset; }
-      .rw-center-btn:active:not(:disabled) { transform: translate(-50%, -50%) scale(0.98); }
-      .rw-center-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+      .rw-center-btn:hover:not([aria-disabled="true"]) { transform: translate(-50%, -50%) scale(1.05); box-shadow: 0 15px 30px -5px rgba(99, 102, 241, 0.6), 0 0 0 1px rgba(0, 0, 0, 0.1) inset; }
+      .rw-center-btn:active:not([aria-disabled="true"]) { transform: translate(-50%, -50%) scale(0.98); }
+      .rw-center-btn[aria-disabled="true"] { opacity: 0.6; cursor: not-allowed; }
+      .rw-spin-status { min-height: 2.5rem; margin: 0; text-align: center; }
       .rw-center-btn.timed-active { background: linear-gradient(135deg, #ef4444 0%, #f97316 100%); animation: rw-timed-pulse 1s ease-in-out infinite; }
       @keyframes rw-timed-pulse { 0%, 100% { box-shadow: 0 10px 25px -5px rgba(239, 68, 68, 0.5); } 50% { box-shadow: 0 10px 25px -5px rgba(239, 68, 68, 0.8), 0 0 15px rgba(239, 68, 68, 0.3); } }
       .rw-result-popup { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(0); z-index: 40; background: white; border-radius: 1rem; padding: 1.5rem 2rem; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(0, 0, 0, 0.05); text-align: center; opacity: 0; transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); min-width: 200px; }
@@ -171,7 +172,7 @@ function renderRouletteWheelPage(lang = "en") {
         ${toolHeader}
         <div class="rw-container">
           <div class="rw-wheel-wrapper">
-            <div data-i18n-aria="tools.roulette-wheel.ui.r6_0" class="rw-wheel-stage" id="wheel-stage" role="img" aria-label="Roulette wheel">
+            <div data-i18n-aria="tools.roulette-wheel.ui.r6_0" class="rw-wheel-stage" id="wheel-stage" role="group" aria-label="Roulette wheel">
               <canvas id="wheel-canvas" class="rw-canvas"></canvas>
               <canvas id="confetti-canvas" class="rw-confetti-canvas"></canvas>
               <div class="rw-pointer">
@@ -181,12 +182,13 @@ function renderRouletteWheelPage(lang = "en") {
                 </svg>
               </div>
               <button id="spin-button" class="rw-center-btn" data-i18n="tools.roulette-wheel.ui.spin-button">${t("tools.roulette-wheel.ui.spin-button", lang)}</button>
-              <div id="result-popup" class="rw-result-popup result-announcement" role="alert" aria-live="polite">
+              <div id="result-popup" class="rw-result-popup result-announcement" aria-hidden="true">
                 <div class="rw-result-label" data-i18n="tools.roulette-wheel.ui.result-label">${t("tools.roulette-wheel.ui.result-label", lang)}</div>
                 <div id="result-text" class="rw-result-text"></div>
               </div>
             </div>
           </div>
+          <p id="spin-status" class="rw-mode-status rw-spin-status" role="status" aria-live="polite" aria-atomic="true">${t("tools.roulette-wheel.js.statusReady", lang)}</p>
           <div class="rw-controls">
             <div class="rw-main-controls">
               <label class="rw-sound-toggle">
@@ -373,6 +375,8 @@ function renderRouletteWheelPage(lang = "en") {
         state.isFullscreen = false;
         state.progressiveCounts = {};
         state.timedSpinning = false;
+        state.nextSpinTimer = null;
+        state.popupTimer = null;
         var elWheelStage = document.getElementById('wheel-stage'), elWheelCanvas = document.getElementById('wheel-canvas'), elConfettiCanvas = document.getElementById('confetti-canvas'), elSpinBtn = document.getElementById('spin-button'), elResultPopup = document.getElementById('result-popup'), elResultText = document.getElementById('result-text'), elSoundToggle = document.getElementById('sound-toggle'), wheelCtx = elWheelCanvas.getContext('2d'), confettiCtx = elConfettiCanvas.getContext('2d');
 
         function randomId() { var b = new Uint8Array(8); crypto.getRandomValues(b); return Array.from(b, function(x) { return x.toString(16).padStart(2, '0'); }).join(''); }
@@ -425,13 +429,39 @@ function renderRouletteWheelPage(lang = "en") {
           return randInt(n);
         }
 
+        function setText(el, text) { if (el.textContent !== text) el.textContent = text; }
+        function syncSpinControls() {
+          var queued = state.nextSpinTimer !== null, last = state.stats.history[0];
+          var label = _t('tools.roulette-wheel.ui.spin-button', 'SPIN'), status, fallback;
+          if (state.timedSpinning) { label = _t('tools.roulette-wheel.ui.btnStop', 'STOP'); status = 'statusTimed'; fallback = 'Spinning. Press STOP to pick the winner.'; }
+          else if (state.spinning) { status = 'statusSpinning'; fallback = 'Spinning\u2026'; }
+          else if (queued) { status = 'statusPending'; fallback = 'Winner: {name}. Next round starting\u2026'; }
+          else if (!last) { status = 'statusReady'; fallback = 'Ready to spin.'; }
+          else if (state.segments.length < MIN_SEGMENTS) { status = 'statusWinner'; fallback = 'Winner: {name}.'; }
+          else { label = _t('tools.roulette-wheel.ui.btnSpinAgain', 'SPIN AGAIN'); status = 'statusResult'; fallback = 'Winner: {name}. Spin again when you are ready.'; }
+          var winner = last ? (last.label || _t('tools.roulette-wheel.js.unknownSegment', 'Unknown')) : '';
+          setText(elSpinBtn, label);
+          setText(document.getElementById('spin-status'), _t('tools.roulette-wheel.js.' + status, fallback).replace('{name}', function() { return winner; }));
+          elSpinBtn.setAttribute('aria-disabled', String(!state.timedSpinning && (state.spinning || queued)));
+          var sessionBusy = state.spinning || state.series.active || state.tournament.active;
+          document.getElementById('start-series-btn').disabled = sessionBusy;
+          document.getElementById('start-tournament-btn').disabled = sessionBusy;
+          document.getElementById('stop-series-btn').disabled = !state.series.active;
+          document.getElementById('stop-tournament-btn').disabled = !state.tournament.active;
+        }
+        function queueSpin(delayMs) {
+          if (state.segments.length < MIN_SEGMENTS) return;
+          state.nextSpinTimer = setTimeout(function() { state.nextSpinTimer = null; spin(); syncSpinControls(); }, delayMs);
+        }
+        function cancelQueuedSpin() { clearTimeout(state.nextSpinTimer); state.nextSpinTimer = null; }
+
         // Timed mode: continuous spinning, click to freeze
         function startTimedSpin() {
           if (state.segments.length < MIN_SEGMENTS) return;
           state.timedSpinning = true;
           state.spinning = true;
           elSpinBtn.classList.add('timed-active');
-          elSpinBtn.textContent = window._t ? window._t('tools.roulette-wheel.ui.btnStop', 'STOP') : 'STOP';
+          syncSpinControls();
           elWheelStage.classList.add('spinning');
           elResultPopup.classList.remove('show', 'bounce');
           var speed = 0.08;
@@ -454,7 +484,6 @@ function renderRouletteWheelPage(lang = "en") {
           state.timedSpinning = false;
           state.spinning = false;
           elSpinBtn.classList.remove('timed-active');
-          elSpinBtn.textContent = window._t ? window._t('tools.roulette-wheel.ui.btnSpin', 'SPIN') : 'SPIN';
           elWheelStage.classList.remove('spinning');
           if (state.spinRaf) cancelAnimationFrame(state.spinRaf);
           var winnerIndex = getIndexAtRotation(state.rotation);
@@ -467,18 +496,15 @@ function renderRouletteWheelPage(lang = "en") {
         }
 
         function spin() {
-          if (state.selectionMode === 'timed') {
-            if (state.timedSpinning) { stopTimedSpin(); return; }
-            startTimedSpin();
-            return;
-          }
-          if (state.spinning) return;
+          if (state.timedSpinning) { stopTimedSpin(); return; }
+          if (state.spinning || state.nextSpinTimer !== null) return;
+          if (state.selectionMode === 'timed') { startTimedSpin(); return; }
           if (state.segments.length < MIN_SEGMENTS) return;
           var winnerIndex = pickWinnerIndex();
           state.winnerIndex = winnerIndex;
           state.spinning = true;
           state.phase = 'spinning';
-          elSpinBtn.disabled = true;
+          syncSpinControls();
           elWheelStage.classList.add('spinning');
           elResultPopup.classList.remove('show', 'bounce');
           var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -500,7 +526,6 @@ function renderRouletteWheelPage(lang = "en") {
               state.rotation = endRot;
               state.spinning = false;
               state.phase = 'roundResult';
-              elSpinBtn.disabled = false;
               elWheelStage.classList.remove('spinning');
               screenShake();
               showResult(winnerIndex);
@@ -530,7 +555,8 @@ function renderRouletteWheelPage(lang = "en") {
           void elResultPopup.offsetHeight;
           elResultPopup.classList.add('bounce', 'show');
           setTimeout(function() { elResultPopup.classList.remove('bounce'); }, 500);
-          setTimeout(function() { elResultPopup.classList.remove('show'); }, 3500);
+          clearTimeout(state.popupTimer);
+          state.popupTimer = setTimeout(function() { elResultPopup.classList.remove('show'); }, 3500);
         }
 
         function updateStatsUI() {
@@ -572,6 +598,7 @@ function renderRouletteWheelPage(lang = "en") {
           var historyList = document.getElementById('history-list');
           if (state.stats.history.length === 0) historyList.innerHTML = '<div class="text-sm text-surface-500 p-2">' + _t('tools.roulette-wheel.js.noSpinsYet', 'No spins yet') + '</div>';
           else historyList.innerHTML = state.stats.history.slice(0, 10).map(function(h) { return '<div class="rw-history-item"><div class="rw-history-color" style="background:' + h.color + '"></div><div class="rw-history-name">' + escapeHtml(h.label || 'Unknown') + '</div><div class="rw-history-time">' + h.time + '</div></div>'; }).join('');
+          syncSpinControls();
         }
 
         function renderSegments() {
@@ -651,15 +678,15 @@ function renderRouletteWheelPage(lang = "en") {
         function savePreset(name) { if (!name.trim()) return; var presets = readPresets().filter(function(p) { return p.name !== name; }); presets.unshift({ name: name.trim(), savedAt: Date.now(), segments: state.segments.map(function(s) { return { id: s.id, label: s.label, color: s.color, weight: s.weight }; }) }); if (writePresets(presets.slice(0, 50))) { renderPresetSelect(); document.getElementById('preset-select').value = 'custom:' + name.trim(); document.getElementById('preset-status').textContent = _t('tools.roulette-wheel.ui.preset-saved', 'Saved: {name}').replace('{name}', name.trim()); } }
         function loadPreset(value) { var isBuiltIn = String(value || '').startsWith('builtin:'), rawName = String(value || '').replace(/^builtin:|^custom:/, ''); var preset = isBuiltIn ? getBuiltInPresetOption(rawName) : readPresets().find(function(item) { return item.name === rawName; }); if (!preset || !Array.isArray(preset.segments)) return false; state.segments = preset.segments.slice(0, MAX_SEGMENTS).map(function(segment, i) { return materializeSegment(segment, i); }); state.stats = { total: 0, counts: {}, history: [] }; state.rotation = 0; setSelectionMode(preset.defaultMode || rouletteBootConfig.defaultSelectionMode); renderSegments(); drawWheel(); updateStatsUI(); var label = isBuiltIn ? _t(preset.labelKey, preset.fallbackLabel || rawName) : rawName; document.getElementById('preset-status').textContent = _t('tools.roulette-wheel.ui.preset-loaded', 'Loaded: {name}').replace('{name}', label); return true; }
 
-        function startSeries(count) { if (state.spinning || state.series.active) return; if (state.segments.length < MIN_SEGMENTS) return; applySeriesState(startRouletteSeries(state, count)); document.getElementById('start-series-btn').disabled = true; document.getElementById('stop-series-btn').disabled = false; updateSeriesStatus(); spin(); }
-        function stopSeries() { applySeriesState(stopRouletteSeries(state)); document.getElementById('start-series-btn').disabled = false; document.getElementById('stop-series-btn').disabled = true; document.getElementById('series-status').textContent = _t('tools.roulette-wheel.ui.series-stopped', 'Series stopped'); }
-        function handleSeriesComplete(winnerIndex) { applySeriesState(advanceRouletteSeries(state)); updateSeriesStatus(); if (state.series.active && state.series.remaining > 0) setTimeout(function() { spin(); }, 500); else { document.getElementById('start-series-btn').disabled = false; document.getElementById('stop-series-btn').disabled = true; document.getElementById('series-status').textContent = _t('tools.roulette-wheel.ui.series-complete', 'Series complete!'); } }
+        function startSeries(count) { if (state.spinning || state.series.active || state.tournament.active) return; if (state.segments.length < MIN_SEGMENTS) return; applySeriesState(startRouletteSeries(state, count)); updateSeriesStatus(); spin(); }
+        function stopSeries() { cancelQueuedSpin(); applySeriesState(stopRouletteSeries(state)); syncSpinControls(); document.getElementById('series-status').textContent = _t('tools.roulette-wheel.ui.series-stopped', 'Series stopped'); }
+        function handleSeriesComplete(winnerIndex) { applySeriesState(advanceRouletteSeries(state)); updateSeriesStatus(); if (state.series.active && state.series.remaining > 0) queueSpin(500); else document.getElementById('series-status').textContent = _t('tools.roulette-wheel.ui.series-complete', 'Series complete!'); syncSpinControls(); }
         function updateSeriesStatus() { var played = state.series.total - state.series.remaining; document.getElementById('series-status').textContent = _t('tools.roulette-wheel.ui.series-progress', 'Spin {played} of {total}').replace('{played}', played).replace('{total}', state.series.total); }
 
         function renderTournamentBracket() { var remainingEl = document.getElementById('tournament-bracket-remaining'), winnersEl = document.getElementById('tournament-bracket-winners'); var emptyText = _t('tools.roulette-wheel.js.bracketAwaiting', 'Start a tournament to populate the bracket.'); if (state.segments.length === 0) remainingEl.innerHTML = '<div class="rw-bracket-empty">' + emptyText + '</div>'; else remainingEl.innerHTML = state.segments.map(function(seg) { return '<div class="rw-bracket-entry"><div class="rw-ranking-color" style="background:' + seg.color + '"></div><div>' + escapeHtml(seg.label || 'Unknown') + '</div></div>'; }).join(''); if (state.tournament.ranking.length === 0) winnersEl.innerHTML = '<div class="rw-bracket-empty">' + emptyText + '</div>'; else winnersEl.innerHTML = state.tournament.ranking.map(function(seg, i) { return '<div class="rw-bracket-entry"><div class="rw-ranking-rank">' + (i + 1) + '</div><div>' + escapeHtml(seg.label || 'Unknown') + '</div></div>'; }).join(''); }
-        function startTournament() { if (state.spinning || state.tournament.active) return; if (state.segments.length < 2) return; applyTournamentState(startRouletteTournament(state, state.segments)); document.getElementById('start-tournament-btn').disabled = true; document.getElementById('stop-tournament-btn').disabled = false; document.getElementById('tournament-ranking').innerHTML = ''; renderTournamentBracket(); document.getElementById('tournament-status').textContent = _t('tools.roulette-wheel.ui.tournament-running', 'Tournament running...'); spin(); }
-        function stopTournament() { applyTournamentState(stopRouletteTournament(state)); if (Array.isArray(state.tournament.originalSegments) && state.tournament.originalSegments.length) { state.segments = state.tournament.originalSegments.map(function(segment) { return { id: segment.id, label: segment.label, color: segment.color, weight: segment.weight }; }); renderSegments(); drawWheel(); } renderTournamentBracket(); document.getElementById('start-tournament-btn').disabled = false; document.getElementById('stop-tournament-btn').disabled = true; document.getElementById('tournament-status').textContent = _t('tools.roulette-wheel.ui.tournament-stopped', 'Tournament stopped'); }
-        function handleTournamentComplete(winnerIndex) { var winner = state.segments[winnerIndex]; var remainingSegments = state.segments.filter(function(_, i) { return i !== winnerIndex; }); applyTournamentState(pushRouletteTournamentWinner(state, winner, remainingSegments)); state.segments = remainingSegments; renderSegments(); drawWheel(); renderTournamentRanking(); if (state.segments.length > 0 && state.tournament.active) setTimeout(function() { spin(); }, 800); else { if (Array.isArray(state.tournament.originalSegments) && state.tournament.originalSegments.length) { state.segments = state.tournament.originalSegments.map(function(segment) { return { id: segment.id, label: segment.label, color: segment.color, weight: segment.weight }; }); renderSegments(); drawWheel(); } renderTournamentBracket(); document.getElementById('start-tournament-btn').disabled = false; document.getElementById('stop-tournament-btn').disabled = true; document.getElementById('tournament-status').textContent = _t('tools.roulette-wheel.ui.tournament-complete', 'Tournament complete!'); } }
+        function startTournament() { if (state.spinning || state.series.active || state.tournament.active) return; if (state.segments.length < 2) return; applyTournamentState(startRouletteTournament(state, state.segments)); document.getElementById('tournament-ranking').innerHTML = ''; renderTournamentBracket(); document.getElementById('tournament-status').textContent = _t('tools.roulette-wheel.ui.tournament-running', 'Tournament running...'); spin(); }
+        function stopTournament() { cancelQueuedSpin(); applyTournamentState(stopRouletteTournament(state)); if (Array.isArray(state.tournament.originalSegments) && state.tournament.originalSegments.length) { state.segments = state.tournament.originalSegments.map(function(segment) { return { id: segment.id, label: segment.label, color: segment.color, weight: segment.weight }; }); renderSegments(); drawWheel(); } renderTournamentBracket(); syncSpinControls(); document.getElementById('tournament-status').textContent = _t('tools.roulette-wheel.ui.tournament-stopped', 'Tournament stopped'); }
+        function handleTournamentComplete(winnerIndex) { var winner = state.segments[winnerIndex]; var remainingSegments = state.segments.filter(function(_, i) { return i !== winnerIndex; }); applyTournamentState(pushRouletteTournamentWinner(state, winner, remainingSegments)); state.segments = remainingSegments; renderSegments(); drawWheel(); renderTournamentRanking(); if (state.segments.length > 0 && state.tournament.active) queueSpin(800); else { if (Array.isArray(state.tournament.originalSegments) && state.tournament.originalSegments.length) { state.segments = state.tournament.originalSegments.map(function(segment) { return { id: segment.id, label: segment.label, color: segment.color, weight: segment.weight }; }); renderSegments(); drawWheel(); } renderTournamentBracket(); document.getElementById('tournament-status').textContent = _t('tools.roulette-wheel.ui.tournament-complete', 'Tournament complete!'); } syncSpinControls(); }
         function renderTournamentRanking() { var container = document.getElementById('tournament-ranking'); container.innerHTML = state.tournament.ranking.map(function(seg, i) { return '<div class="rw-ranking-item"><div class="rw-ranking-rank">' + (i + 1) + '</div><div class="rw-ranking-color" style="background:' + seg.color + '"></div><div class="rw-ranking-name">' + escapeHtml(seg.label || ('Option ' + (i + 1))) + '</div></div>'; }).join(''); renderTournamentBracket(); }
 
         // Fullscreen
@@ -693,7 +720,8 @@ function renderRouletteWheelPage(lang = "en") {
           renderTournamentBracket();
           setSelectionMode(rouletteBootConfig.defaultSelectionMode);
 
-          elSpinBtn.addEventListener('click', function() { spin(); });
+          elSpinBtn.addEventListener('click', function(e) { if (e.detail > 1) return; spin(); });
+          elSpinBtn.addEventListener('keydown', function(e) { if (e.repeat && e.key === 'Enter') e.preventDefault(); });
           elSoundToggle.addEventListener('change', function() { state.audio.enabled = elSoundToggle.checked; if (state.audio.enabled) ensureAudioCtx(state.audio); });
           document.getElementById('sound-theme-select').addEventListener('change', function(e) { state.soundThemeId = e.target.value || 'casino'; });
           document.getElementById('clear-stats-btn').addEventListener('click', function() { state.stats = { total: 0, counts: {}, history: [] }; state.progressiveCounts = {}; updateStatsUI(); });
