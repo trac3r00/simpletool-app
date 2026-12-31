@@ -1348,7 +1348,16 @@ export default {
         "ui": {
           "r6_0": "Roulette wheel",
           "r6_1": "New segment name",
-          "r6_2": "Preset name"
+          "r6_2": "Preset name",
+          "btnSpinAgain": "SPIN AGAIN"
+        },
+        "js": {
+          "statusReady": "Ready to spin.",
+          "statusSpinning": "Spinning…",
+          "statusTimed": "Spinning. Press STOP to pick the winner.",
+          "statusPending": "Winner: {name}. Next round starting…",
+          "statusResult": "Winner: {name}. Spin again when you are ready.",
+          "statusWinner": "Winner: {name}."
         }
       },
       "marble-roulette": {
@@ -2886,7 +2895,16 @@ export default {
         "ui": {
           "r6_0": "룰렛 휠",
           "r6_1": "새 항목 이름",
-          "r6_2": "프리셋 이름"
+          "r6_2": "프리셋 이름",
+          "btnSpinAgain": "한 번 더"
+        },
+        "js": {
+          "statusReady": "돌릴 준비가 되었습니다.",
+          "statusSpinning": "돌아가는 중…",
+          "statusTimed": "돌아가는 중입니다. 정지를 눌러 당첨을 정하세요.",
+          "statusPending": "당첨: {name}. 곧 다음 회차를 시작합니다…",
+          "statusResult": "당첨: {name}. 준비되면 한 번 더 돌리세요.",
+          "statusWinner": "당첨: {name}."
         }
       },
       "marble-roulette": {
@@ -4424,7 +4442,16 @@ export default {
         "ui": {
           "r6_0": "ルーレット",
           "r6_1": "新しい項目名",
-          "r6_2": "プリセット名"
+          "r6_2": "プリセット名",
+          "btnSpinAgain": "もう一度"
+        },
+        "js": {
+          "statusReady": "回す準備ができました。",
+          "statusSpinning": "回転中…",
+          "statusTimed": "回転中です。ストップを押すと当選が決まります。",
+          "statusPending": "当選: {name}。まもなく次のラウンドを始めます…",
+          "statusResult": "当選: {name}。準備ができたら、もう一度回してください。",
+          "statusWinner": "当選: {name}。"
         }
       },
       "marble-roulette": {
@@ -5962,7 +5989,16 @@ export default {
         "ui": {
           "r6_0": "Ruleta",
           "r6_1": "Nombre del nuevo segmento",
-          "r6_2": "Nombre del preajuste"
+          "r6_2": "Nombre del preajuste",
+          "btnSpinAgain": "OTRA VEZ"
+        },
+        "js": {
+          "statusReady": "Listo para girar.",
+          "statusSpinning": "Girando…",
+          "statusTimed": "Girando. Pulsa PARAR para elegir al ganador.",
+          "statusPending": "Ganador: {name}. Empieza la siguiente ronda…",
+          "statusResult": "Ganador: {name}. Vuelve a girar cuando quieras.",
+          "statusWinner": "Ganador: {name}."
         }
       },
       "marble-roulette": {
@@ -7500,7 +7536,16 @@ export default {
         "ui": {
           "r6_0": "轮盘",
           "r6_1": "新分区名称",
-          "r6_2": "预设名称"
+          "r6_2": "预设名称",
+          "btnSpinAgain": "再转一次"
+        },
+        "js": {
+          "statusReady": "可以开始旋转了。",
+          "statusSpinning": "旋转中…",
+          "statusTimed": "旋转中。按“停止”选出获胜者。",
+          "statusPending": "获胜者：{name}。下一轮即将开始…",
+          "statusResult": "获胜者：{name}。准备好后可再转一次。",
+          "statusWinner": "获胜者：{name}。"
         }
       },
       "marble-roulette": {
@@ -9038,7 +9083,16 @@ export default {
         "ui": {
           "r6_0": "輪盤",
           "r6_1": "新區塊名稱",
-          "r6_2": "預設名稱"
+          "r6_2": "預設名稱",
+          "btnSpinAgain": "再轉一次"
+        },
+        "js": {
+          "statusReady": "可以開始轉動了。",
+          "statusSpinning": "轉動中…",
+          "statusTimed": "轉動中。按「停止」選出得獎者。",
+          "statusPending": "得獎者：{name}。下一輪即將開始…",
+          "statusResult": "得獎者：{name}。準備好後可再轉一次。",
+          "statusWinner": "得獎者：{name}。"
         }
       },
       "marble-roulette": {
@@ -10576,7 +10630,16 @@ export default {
         "ui": {
           "r6_0": "Roue de la fortune",
           "r6_1": "Nom du nouveau segment",
-          "r6_2": "Nom du préréglage"
+          "r6_2": "Nom du préréglage",
+          "btnSpinAgain": "REJOUER"
+        },
+        "js": {
+          "statusReady": "Prêt à tourner.",
+          "statusSpinning": "La roue tourne…",
+          "statusTimed": "La roue tourne. Appuyez sur ARRÊTER pour désigner le gagnant.",
+          "statusPending": "Gagnant : {name}. La manche suivante commence…",
+          "statusResult": "Gagnant : {name}. Relancez quand vous voulez.",
+          "statusWinner": "Gagnant : {name}."
         }
       },
       "marble-roulette": {
@@ -12114,7 +12177,16 @@ export default {
         "ui": {
           "r6_0": "Glücksrad",
           "r6_1": "Name des neuen Segments",
-          "r6_2": "Name der Vorlage"
+          "r6_2": "Name der Vorlage",
+          "btnSpinAgain": "NOCHMAL"
+        },
+        "js": {
+          "statusReady": "Bereit zum Drehen.",
+          "statusSpinning": "Das Rad dreht sich…",
+          "statusTimed": "Das Rad dreht sich. Drücke STOPP, um den Gewinner zu ziehen.",
+          "statusPending": "Gewinner: {name}. Die nächste Runde startet gleich…",
+          "statusResult": "Gewinner: {name}. Drehe erneut, wenn du bereit bist.",
+          "statusWinner": "Gewinner: {name}."
         }
       },
       "marble-roulette": {
@@ -13652,7 +13724,16 @@ export default {
         "ui": {
           "r6_0": "Roleta",
           "r6_1": "Nome do novo segmento",
-          "r6_2": "Nome da predefinição"
+          "r6_2": "Nome da predefinição",
+          "btnSpinAgain": "DE NOVO"
+        },
+        "js": {
+          "statusReady": "Pronto para girar.",
+          "statusSpinning": "Girando…",
+          "statusTimed": "Girando. Pressione PARAR para sortear o vencedor.",
+          "statusPending": "Vencedor: {name}. A próxima rodada vai começar…",
+          "statusResult": "Vencedor: {name}. Gire de novo quando quiser.",
+          "statusWinner": "Vencedor: {name}."
         }
       },
       "marble-roulette": {
@@ -15190,7 +15271,16 @@ export default {
         "ui": {
           "r6_0": "Vòng quay",
           "r6_1": "Tên ô mới",
-          "r6_2": "Tên mẫu đặt sẵn"
+          "r6_2": "Tên mẫu đặt sẵn",
+          "btnSpinAgain": "QUAY TIẾP"
+        },
+        "js": {
+          "statusReady": "Sẵn sàng quay.",
+          "statusSpinning": "Đang quay…",
+          "statusTimed": "Đang quay. Nhấn DỪNG để chọn người thắng.",
+          "statusPending": "Người thắng: {name}. Sắp bắt đầu vòng tiếp theo…",
+          "statusResult": "Người thắng: {name}. Quay tiếp khi bạn sẵn sàng.",
+          "statusWinner": "Người thắng: {name}."
         }
       },
       "marble-roulette": {
